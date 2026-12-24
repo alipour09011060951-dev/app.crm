@@ -1,0 +1,64 @@
+
+name: Deploy PARSNIROO Center V1.0.9
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'PARSNIROO-CENTER-V1.0.9.zip'
+      - '.github/workflows/deploy.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: parsniroo-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: دریافت فایل‌های مخزن
+        uses: actions/checkout@v4
+
+      - name: استخراج بسته PARSNIROO
+        run: |
+          unzip -q "PARSNIROO-CENTER-V1.0.9.zip" -d extracted
+          ROOT="extracted/PARSNIROO-CENTER-V1.0.9"
+
+          test -f "$ROOT/index.html"
+          test -f "$ROOT/app.js"
+          test -f "$ROOT/marketer/index.html"
+
+          mkdir -p _site/marketer
+
+          cp "$ROOT/index.html" _site/
+          cp "$ROOT/app.js" _site/
+          cp "$ROOT/styles.css" _site/
+          cp "$ROOT/config.js" _site/
+          cp "$ROOT/manifest.webmanifest" _site/
+          cp "$ROOT/sw.js" _site/
+
+          cp -a "$ROOT/marketer/." _site/marketer/
+
+      - name: تنظیم GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: آماده‌سازی سایت
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: انتشار سایت
+        id: deployment
+        uses: actions/deploy-pages@v4

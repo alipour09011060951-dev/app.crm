@@ -1,12 +1,12 @@
-
-name: Deploy PARSNIROO Center V1.0.9
+```yaml
+name: Deploy PARSNIROO Center V1.0.10
 
 on:
   push:
     branches:
       - main
     paths:
-      - 'PARSNIROO-CENTER-V1.0.9.zip'
+      - 'PARSNIROO-CENTER-V1.0.10.zip'
       - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
@@ -38,9 +38,9 @@ jobs:
           set -e
           mkdir -p extracted _site
 
-          unzip -q "PARSNIROO-CENTER-V1.0.9.zip" -d extracted
+          unzip -q "PARSNIROO-CENTER-V1.0.10.zip" -d extracted
 
-          APP="extracted/PARSNIROO-CENTER-V1.0.9"
+          APP="extracted/PARSNIROO-CENTER-V1.0.10"
 
           test -f "$APP/index.html"
           test -f "$APP/app.js"
@@ -61,3 +61,4 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+```

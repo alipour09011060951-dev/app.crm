@@ -16,49 +16,48 @@ permissions:
   id-token: write
 
 concurrency:
-  group: parsniroo-pages
+  group: pages
   cancel-in-progress: true
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
-
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
 
     steps:
-      - name: دریافت فایل‌های مخزن
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: استخراج بسته PARSNIROO
-        run: |
-          unzip -q "PARSNIROO-CENTER-V1.0.9.zip" -d extracted
-          ROOT="extracted/PARSNIROO-CENTER-V1.0.9"
-
-          test -f "$ROOT/index.html"
-          test -f "$ROOT/app.js"
-          test -f "$ROOT/marketer/index.html"
-
-          mkdir -p _site/marketer
-
-          cp "$ROOT/index.html" _site/
-          cp "$ROOT/app.js" _site/
-          cp "$ROOT/styles.css" _site/
-          cp "$ROOT/config.js" _site/
-          cp "$ROOT/manifest.webmanifest" _site/
-          cp "$ROOT/sw.js" _site/
-
-          cp -a "$ROOT/marketer/." _site/marketer/
-
-      - name: تنظیم GitHub Pages
+      - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: آماده‌سازی سایت
-        uses: actions/upload-pages-artifact@v3
+      - name: Extract application ZIP
+        run: |
+          set -e
+          mkdir -p extracted _site
+
+          unzip -q "PARSNIROO-CENTER-V1.0.9.zip" -d extracted
+
+          APP="extracted/PARSNIROO-CENTER-V1.0.9"
+
+          test -f "$APP/index.html"
+          test -f "$APP/app.js"
+          test -f "$APP/marketer/index.html"
+
+          cp -a "$APP/." _site/
+
+          touch _site/.nojekyll
+
+          echo "Published files:"
+          find _site -maxdepth 2 -type f | sort
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
         with:
           path: _site
 
-      - name: انتشار سایت
+      - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

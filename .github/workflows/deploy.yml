@@ -1,7 +1,7 @@
-```yaml
+
 name: Deploy PARSNIROO CRM
 
-on:
+'on':
   push:
     branches:
       - main
@@ -47,4 +47,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-```

@@ -1,5 +1,5 @@
 ```yaml
-name: Deploy PARSNIROO Center V1.0.10
+name: Deploy PARSNIROO CRM
 
 on:
   push:
@@ -33,24 +33,11 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Extract application ZIP
+      - name: Prepare website
         run: |
-          set -e
-          mkdir -p extracted _site
-
-          unzip -q "PARSNIROO-CENTER-V1.0.10.zip" -d extracted
-
-          APP="extracted/PARSNIROO-CENTER-V1.0.9"
-
-          test -f "$APP/index.html"
-          test -f "$APP/app.js"
-          test -f "$APP/marketer/index.html"
-
-          cp -a "$APP/." _site/
+          mkdir -p _site
+          cp index.html _site/index.html
           touch _site/.nojekyll
-
-          echo "Published files:"
-          find _site -maxdepth 2 -type f | sort
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4

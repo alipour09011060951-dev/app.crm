@@ -40,14 +40,13 @@ jobs:
 
           unzip -q "PARSNIROO-CENTER-V1.0.10.zip" -d extracted
 
-          APP="extracted/PARSNIROO-CENTER-V1.0.10"
+          APP="extracted/PARSNIROO-CENTER-V1.0.9"
 
           test -f "$APP/index.html"
           test -f "$APP/app.js"
           test -f "$APP/marketer/index.html"
 
           cp -a "$APP/." _site/
-
           touch _site/.nojekyll
 
           echo "Published files:"

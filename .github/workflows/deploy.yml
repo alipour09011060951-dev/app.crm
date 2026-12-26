@@ -6,7 +6,7 @@ on:
     branches:
       - main
     paths:
-      - 'PARSNIROO-CENTER-V1.0.10.zip'
+      - 'index.html'
       - '.github/workflows/deploy.yml'
   workflow_dispatch:
 

@@ -4,8 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#101b35">
-  <meta name="description" content="سامانه مدیریت بازاریابی تلفنی و CRM">
-  <title>بازاریاب هوشمند | TeleMarketing CRM - V1.0.14</title>
+  <meta name="description" content="سامانه مدیریت بازاریابی تلفنی و CRM · مخزن پوشه‌بندی‌شده و صفحه‌بندی سمت سرور">
+  <meta name="application-version" content="V1.0.21">
+  <meta name="revision-date" content="2026-12-29">
+  <title>بازاریاب هوشمند | TeleMarketing CRM - V1.0.21</title>
   <style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
 :root{--bg:#f3f6fc;--surface:#fff;--surface2:#f7f9fd;--text:#17233d;--muted:#75819a;--line:#e6ebf4;--primary:#2764e7;--primary2:#1749bd;--accent:#16b8a6;--sidebar:#101b35;--shadow:0 12px 35px rgba(27,48,90,.07);font-family:'Vazirmatn',Tahoma,sans-serif}
@@ -34,7 +36,7 @@ body[data-theme="20"]{--primary:#00b9e8;--sidebar:#071a35;--bg:#eaf7ff}
 @media(max-width:1050px){.stats-grid{grid-template-columns:repeat(2,1fr)}.content-grid,.dialer-layout{grid-template-columns:1fr}.theme-grid{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:760px){.sidebar{transform:translateX(105%);transition:.25s;width:275px}.sidebar.open{transform:translateX(0)}.main{margin:0;padding:0 14px 25px}.topbar{height:72px;margin-bottom:18px}.mobile-menu{display:block}.topbar h2{font-size:17px}.date-chip{display:none}.welcome-row,.page-tools{align-items:flex-start;flex-direction:column}.stats-grid{gap:9px}.stat-card{padding:13px;min-height:112px}.stat-card strong{font-size:23px}.content-grid{gap:8px}.panel{padding:14px}.filter-row{flex-wrap:wrap}.filter-row input{flex-basis:100%}.tool-actions{width:100%}.tool-actions .btn{flex:1}.cards-grid{grid-template-columns:1fr}.theme-grid{grid-template-columns:repeat(2,1fr)}.settings-grid,.form-grid{grid-template-columns:1fr}.span-2{grid-column:auto}.dialer-layout{gap:12px}.dialer-card{padding:20px}.result-options{gap:7px}.result-option{padding:11px 5px}.login-card{padding:25px}.top-actions{gap:6px}.version-chip{font-size:9px;padding:6px}.footer{padding:20px 0}}
 
-/* V1.0.13: انتخاب فضای کاری پیش از ورود */
+/* V1.0.21: انتخاب فضای کاری پیش از ورود */
 .home-view{min-height:100vh;background:radial-gradient(circle at 12% 12%,#dceaff 0,transparent 30%),radial-gradient(circle at 90% 85%,#e4e0ff 0,transparent 28%),linear-gradient(135deg,#f7faff,#eef3fb);position:relative;padding:0 5vw 36px}
 .home-topbar{height:88px;display:flex;align-items:center;gap:18px;border-bottom:1px solid #dfe7f3;max-width:1320px;margin:auto;position:relative}
 .home-menu-toggle{font-size:20px;width:44px;height:44px}
@@ -56,7 +58,7 @@ body[data-theme="20"]{--primary:#00b9e8;--sidebar:#071a35;--bg:#eaf7ff}
 .account-status{display:flex;align-items:center;gap:12px;background:#f4f7fc;padding:14px;border-radius:13px;margin:4px 0 15px}.account-status p{margin:4px 0 0}.account-profile{padding:10px 2px;color:#43516b;font-size:12px}.account-login{border-top:1px solid var(--line);padding-top:12px}.account-login h4{margin:4px 0}.account-foot{display:flex;align-items:center;justify-content:space-between;margin-top:12px;color:var(--muted);font-size:11px}
 @media(max-width:700px){.home-view{padding:0 18px 25px}.home-topbar{height:72px}.home-content{padding-top:55px}.home-modules{grid-template-columns:1fr;gap:14px}.home-module{min-height:230px;padding:22px}.home-intro{margin-bottom:28px}.home-module strong{font-size:22px}}
 
-/* V1.0.13: local-first workspace and organization onboarding */
+/* V1.0.21: local-first workspace and organization onboarding */
 .account-mode{display:inline-flex;align-items:center;margin:2px 0 12px;padding:6px 10px;border-radius:20px;background:#edf5ff;color:#2764c7;font-size:10px;font-weight:700}
 .account-signup{border-top:1px solid var(--line);padding-top:14px;margin-top:8px}
 .account-signup h4{margin:4px 0 5px;font-size:14px}
@@ -67,7 +69,7 @@ body[data-theme="20"]{--primary:#00b9e8;--sidebar:#071a35;--bg:#eaf7ff}
 
 .account-data-summary{margin:10px 0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);color:var(--muted);font-size:.88rem;line-height:1.9}
 
-/* V1.0.13 — business bank and import wizard */
+/* V1.0.21 — business bank and import wizard */
 .bank-tabs{display:flex;gap:8px;margin:0 0 16px;border-bottom:1px solid var(--line);padding-bottom:10px;overflow:auto}
 .bank-tab{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:12px;padding:12px 16px;font-weight:800;font-size:12px;white-space:nowrap;display:flex;align-items:center;gap:10px}
 .bank-tab span{background:var(--surface2);border-radius:20px;padding:3px 8px;font-size:10px}
@@ -101,7 +103,7 @@ body[data-theme="20"]{--primary:#00b9e8;--sidebar:#071a35;--bg:#eaf7ff}
 @media(max-width:760px){.import-top-grid{grid-template-columns:1fr}.import-modal{padding:16px}.bank-summary{align-items:flex-start}.bank-bulk{width:100%}.bank-bulk input{flex:1;min-width:120px}.bank-filter-row select{max-width:none;flex:1}.import-footer{align-items:stretch}.import-actions{width:100%}.import-actions button{flex:1}}
 
 
-/* V1.0.14 — password recovery is embedded in index.html */
+/* V1.0.21 — password recovery is embedded in index.html */
 #passwordRecoveryView{position:fixed;inset:0;z-index:10000;display:none;place-items:center;padding:20px;background:radial-gradient(circle at 15% 10%,#dce8ff,transparent 38%),linear-gradient(135deg,#eef3fb,#f8fafc);font-family:Tahoma,Arial,sans-serif;color:#17243b}
 #passwordRecoveryView.active{display:grid}
 #passwordRecoveryView .recovery-card{width:min(460px,100%);background:#fff;border:1px solid #e3e9f2;border-radius:22px;padding:30px;box-shadow:0 20px 60px #172b4d18}
@@ -113,6 +115,22 @@ body[data-theme="20"]{--primary:#00b9e8;--sidebar:#071a35;--bg:#eaf7ff}
 #passwordRecoveryView .recovery-message.error{background:#fff0f0;color:#a52e37}
 #passwordRecoveryView .recovery-message.success{background:#e9f8f1;color:#08764d}
 #passwordRecoveryView .recovery-save{width:100%;margin-top:20px}
+  
+/* V1.0.21 — Performance & Productivity Center */
+.performance-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:16px 0}
+.performance-stat{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:17px;box-shadow:var(--shadow)}
+.performance-stat small{display:block;color:var(--muted);font-size:11px}.performance-stat strong{display:block;font-size:25px;margin-top:8px;color:var(--text)}
+.performance-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.performance-tabs button{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:10px;padding:10px 14px;cursor:pointer;font:inherit;font-size:12px}.performance-tabs button.active{background:var(--sidebar);color:#fff;border-color:var(--sidebar)}
+.performance-pane{display:none}.performance-pane.active{display:block}.performance-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.performance-form label{display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:12px}.performance-form input,.performance-form select,.performance-form textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px;background:var(--surface2);color:var(--text);font:inherit}.performance-form textarea{min-height:90px;resize:vertical}.performance-form .wide{grid-column:1/-1}.performance-note{border:1px solid var(--line);background:var(--surface2);border-radius:12px;padding:13px;font-size:12px;line-height:2;color:var(--muted);margin:12px 0}.performance-table{width:100%;border-collapse:collapse;min-width:650px}.performance-table th,.performance-table td{padding:11px;border-bottom:1px solid var(--line);text-align:right;font-size:12px;vertical-align:top}.performance-table th{color:var(--muted);font-weight:700;background:var(--surface2)}.performance-actions{display:flex;gap:6px;flex-wrap:wrap}.performance-actions button{border:1px solid var(--line);background:var(--surface2);color:var(--text);border-radius:8px;padding:6px 9px;font:inherit;font-size:11px;cursor:pointer}.performance-actions button.approve{background:#e8f7ef;color:#08764d;border-color:#c7ebd7}.performance-actions button.reject{background:#fff0f0;color:#a52e37;border-color:#f0d1d1}.performance-tag{display:inline-block;border-radius:20px;padding:3px 8px;background:var(--surface2);font-size:10px;color:var(--muted)}.performance-tag.pending{background:#fff4df;color:#95600a}.performance-tag.approved{background:#e8f7ef;color:#08764d}.performance-tag.rejected{background:#fff0f0;color:#a52e37}.performance-tag.review{background:#eaf1ff;color:#2459b5}.performance-empty{padding:22px;text-align:center;color:var(--muted);font-size:12px}
+@media(max-width:850px){.performance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.performance-form{grid-template-columns:1fr}.performance-form .wide{grid-column:auto}}
+
+  
+/* V1.0.21 — invitation lifecycle */
+.invite-state{display:inline-block;margin:0 0 7px;padding:4px 8px;border-radius:20px;background:#eef2f7;color:#526174;font-size:10px;font-weight:700}
+.invite-sent{background:#fff4df;color:#95600a}.invite-accepted{background:#e8f7ef;color:#08764d}
+.invite-expired,.invite-failed{background:#fff0f0;color:#a52e37}.invite-revoked{background:#f1f1f1;color:#666}
+.invite-status{font-size:10px;color:var(--muted);margin-top:5px;line-height:1.7}
+
   </style>
   <script>
 // Supabase public client configuration for PARSNIROO CRM.
@@ -121,7 +139,8 @@ body[data-theme="20"]{--primary:#00b9e8;--sidebar:#071a35;--bg:#eaf7ff}
 window.APP_CONFIG = {
   SUPABASE_URL: "https://coitgotpejhsaxxpxjmc.supabase.co",
   SUPABASE_ANON_KEY: "sb_publishable_ZsDF82GHDVJwUNX0xbzMzQ_ZMEzDZyl",
-  APP_VERSION: "V1.0.14"
+  APP_VERSION: "V1.0.21",
+  APP_REDIRECT_URL: "https://alipour09011060951-dev.github.io/app.crm/"
 };
 
   </script>
@@ -135,10 +154,10 @@ window.APP_CONFIG = {
       <h2 id="recoveryTitle">تعیین رمز عبور جدید</h2>
       <p>لینک بازیابی تأیید شد. رمز جدید را دو بار وارد و ذخیره کنید.</p>
       <form id="passwordRecoveryForm" class="hidden">
-        <label for="newRecoveryPassword">رمز عبور جدید (حداقل ۸ کاراکتر)</label>
-        <input id="newRecoveryPassword" type="password" minlength="8" autocomplete="new-password" required>
+        <label for="newRecoveryPassword">رمز عبور جدید (حداقل ۱۰ کاراکتر)</label>
+        <input id="newRecoveryPassword" type="password" minlength="10" autocomplete="new-password" required>
         <label for="confirmRecoveryPassword">تکرار رمز عبور جدید</label>
-        <input id="confirmRecoveryPassword" type="password" minlength="8" autocomplete="new-password" required>
+        <input id="confirmRecoveryPassword" type="password" minlength="10" autocomplete="new-password" required>
         <button id="saveRecoveryPasswordBtn" class="btn primary recovery-save" type="submit">ذخیره رمز جدید</button>
       </form>
       <div id="passwordRecoveryMessage" class="recovery-message" role="status" aria-live="polite">در حال بررسی لینک بازیابی...</div>
@@ -150,7 +169,7 @@ window.APP_CONFIG = {
     <header class="home-topbar">
       <button id="homeMenuToggle" class="icon-btn home-menu-toggle" aria-label="باز کردن منو">☰</button>
       <div class="brand home-brand"><div class="brand-mark">TM</div><div><b>بازاریاب هوشمند</b><small>TeleMarketing CRM</small></div></div>
-      <span class="version-chip" id="homeVersion">V1.0.14</span>
+      <span class="version-chip" id="homeVersion">V1.0.21</span>
     </header>
     <div id="homeMenu" class="home-menu hidden">
       <button id="accountOpenBtn">♙ حساب کاربری و دیتاسنتر</button>
@@ -178,6 +197,7 @@ window.APP_CONFIG = {
         <button class="nav-item admin-only" data-page="team">♙ <span>بازاریاب‌ها</span></button>
         <button class="nav-item" data-page="dialer">☎ <span>مرکز تماس</span></button>
         <button class="nav-item" data-page="followups">◷ <span>پیگیری‌ها</span></button>
+        <button class="nav-item" data-page="performance">◉ <span>مدیریت عملکرد و بهره‌وری</span></button>
         <button class="nav-item admin-only" data-page="reports">▥ <span>گزارش‌ها</span></button>
         <button class="nav-item admin-only" data-page="settings">⚙ <span>تنظیمات و قالب‌ها</span></button>
         <button class="nav-item" id="sidebarAccountBtn">♙ <span>حساب کاربری و دیتاسنتر</span></button>
@@ -189,7 +209,7 @@ window.APP_CONFIG = {
       <header class="topbar">
         <button id="menuToggle" class="icon-btn mobile-menu" aria-label="منو">☰</button>
         <div><div class="eyebrow" id="pageEyebrow">WORKSPACE / OVERVIEW</div><h2 id="pageTitle">داشبورد</h2></div>
-        <div class="top-actions"><span class="date-chip" id="todayText"></span><span class="version-chip" id="versionText">V1.0.14</span><div class="avatar" id="topAvatar">م</div></div>
+        <div class="top-actions"><span class="date-chip" id="todayText"></span><span class="version-chip" id="versionText">V1.0.21</span><div class="avatar" id="topAvatar">م</div></div>
       </header>
 
       <section id="page-dashboard" class="page active">
@@ -212,7 +232,7 @@ window.APP_CONFIG = {
         <div class="bank-tabs" role="tablist"><button class="bank-tab active" id="bankBusinessesTab" data-bank-view="businesses">A · بانک اطلاعاتی مشاغل <span id="businessBankCount">۰</span></button><button class="bank-tab" id="bankCustomersTab" data-bank-view="customers">B · بانک مشتریان <span id="customerBankCount">۰</span></button></div>
         <div class="filter-row bank-filter-row"><input id="leadSearch" placeholder="جستجو نام، شماره، شهر، آدرس یا صنف..."><select id="groupFilter"><option value="">همه گروه‌ها</option></select><select id="leadStatusFilter"><option value="">همه وضعیت‌ها</option><option value="new">جدید</option><option value="interested">علاقه‌مند</option><option value="followup">نیازمند پیگیری</option><option value="not_interested">عدم تمایل</option><option value="do_not_call">عدم تماس</option></select><button class="btn ghost" id="refreshLeads">↻ بروزرسانی</button></div>
         <div id="businessBankView">
-          <article class="panel"><div class="bank-summary"><div><b>مخزن اصلی مشاغل</b><p class="muted">تمام ردیف‌های خام واردشده یا ثبت‌شده؛ هنوز لزوماً مشتری پیگیری‌شده نیستند.</p></div><div class="bank-bulk"><span id="selectedBusinessCount">۰ انتخاب</span><input id="bulkGroupName" placeholder="نام گروه برای ردیف‌های انتخابی"><button class="btn secondary" id="assignGroupBtn">اعمال گروه</button></div></div><div class="table-wrap"><table><thead><tr><th><input type="checkbox" id="selectAllBusinesses" aria-label="انتخاب همه"></th><th>نام شغل / کسب‌وکار</th><th>شماره تماس</th><th>شماره دوم</th><th>شهر / استان</th><th>صنف</th><th>گروه</th><th>عملیات</th></tr></thead><tbody id="businessBankBody"><tr><td colspan="8" class="empty">در حال بارگذاری...</td></tr></tbody></table></div></article>
+          <article class="panel"><div class="bank-summary"><div><b>مخزن اصلی مشاغل · V1.0.21</b><p class="muted">نمایش صفحه‌ای از دیتابیس؛ هیچ‌گاه کل ۶۶٬۹۱۱ رکورد در مرورگر بارگذاری نمی‌شود.</p></div><div class="bank-bulk"><span id="selectedBusinessCount">۰ انتخاب</span><button class="btn ghost" id="createBusinessFolderBtn">＋ پوشه جدید</button><button class="btn secondary hidden" id="moveSelectedBusinessesBtn" type="button">انتقال انتخابی</button><button class="btn danger hidden" id="archiveSelectedBusinessesBtn" type="button">بایگانی انتخابی</button></div></div><div class="filter-row"><select id="businessFolderFilter"><option value="">همه پوشه‌ها</option></select><select id="businessImportFilter"><option value="">همه فایل‌های ورودی</option></select><select id="businessArchiveFilter"><option value="active">مشاغل فعال</option><option value="archived">بایگانی‌شده‌ها</option></select><select id="businessPageSize"><option value="50">۵۰ ردیف</option><option value="100" selected>۱۰۰ ردیف</option><option value="200">۲۰۰ ردیف</option></select></div><div class="bank-summary"><span id="businessPageSummary" class="muted">در حال دریافت اطلاعات...</span><div class="tool-actions"><button class="btn ghost" id="businessPrevPage">صفحه قبل</button><button class="btn ghost" id="businessNextPage">صفحه بعد</button></div></div><div class="table-wrap"><table><thead><tr><th><input type="checkbox" id="selectAllBusinesses" aria-label="انتخاب صفحه"></th><th>نام شغل / کسب‌وکار</th><th>شماره تماس</th><th>شماره دوم</th><th>شهر / استان</th><th>صنف</th><th>پوشه / فایل</th><th>عملیات</th></tr></thead><tbody id="businessBankBody"><tr><td colspan="8" class="empty">در حال بارگذاری...</td></tr></tbody></table><input id="bulkGroupName" class="hidden"><button id="assignGroupBtn" class="hidden" type="button">گروه</button></div></article>
         </div>
         <div id="customerBankView" class="hidden">
           <article class="panel"><div class="panel-head"><div><h3>پرونده مشتریان دارای سابقه</h3><p class="muted">هر شغلی که حداقل یک مکالمه یا پیگیری داشته باشد، در این بانک نمایش داده می‌شود.</p></div></div><div class="table-wrap"><table><thead><tr><th>نام مشتری</th><th>شماره</th><th>شهر</th><th>صنف</th><th>تعداد مکالمه</th><th>آخرین مکالمه</th><th>آخرین نتیجه</th><th>عملیات</th></tr></thead><tbody id="customerBankBody"><tr><td colspan="8" class="empty">هنوز پرونده مشتری دارای سابقه وجود ندارد.</td></tr></tbody></table></div></article>
@@ -226,7 +246,7 @@ window.APP_CONFIG = {
 
       <section id="page-team" class="page">
         <div class="page-tools"><div><h1>CRM سازمانی افراد</h1><p class="muted">پرونده افراد، همکاران، مدیران، سرپرستان و اطلاعات تماس سازمان</p></div><div class="tool-actions"><button class="btn primary" id="addPersonBtn">＋ ثبت فرد جدید</button><button class="btn ghost" id="teamRefresh">↻ بروزرسانی</button></div></div>
-        <article class="panel"><div class="panel-head"><div><h3>دفتر اطلاعات افراد سازمان</h3><p class="muted">این پرونده‌ها حتی قبل از ساخت حساب ورود، قابل ثبت و نگهداری هستند.</p></div></div><div class="table-wrap"><table><thead><tr><th>نام و نام خانوادگی</th><th>موبایل</th><th>واحد</th><th>سمت</th><th>ایمیل</th><th>وضعیت</th></tr></thead><tbody id="peopleBody"><tr><td colspan="6" class="empty">هنوز فردی ثبت نشده است.</td></tr></tbody></table></div></article>
+        <article class="panel"><div class="panel-head"><div><h3>دفتر اطلاعات افراد سازمان</h3><p class="muted">پرونده فرد، دعوت‌نامه و حساب ورود سه وضعیت جداگانه دارند. عضو پس از دریافت لینک، رمز خودش را تعیین می‌کند.</p></div></div><div class="table-wrap"><table><thead><tr><th>نام و نام خانوادگی</th><th>موبایل</th><th>واحد</th><th>سمت</th><th>ایمیل</th><th>وضعیت</th><th>حساب ورود</th></tr></thead><tbody id="peopleBody"><tr><td colspan="7" class="empty">هنوز فردی ثبت نشده است.</td></tr></tbody></table></div></article>
         <article class="panel"><div class="panel-head"><div><h3>حساب‌های دارای دسترسی به سامانه</h3><p class="muted">فقط کاربرانی که حساب ورود برایشان ایجاد شده است.</p></div></div><div class="table-wrap"><table><thead><tr><th>نام</th><th>ایمیل ورود</th><th>نقش</th><th>وضعیت</th><th>عضویت</th></tr></thead><tbody id="teamBody"><tr><td colspan="5" class="empty">در حال بارگذاری...</td></tr></tbody></table></div></article>
         <p class="hint">ثبت پرونده فرد به‌تنهایی برای او حساب ورود ایجاد نمی‌کند. ایجاد حساب کاربری و دعوت امن همکاران مرحله جداگانه‌ای است.</p>
       </section>
@@ -250,6 +270,45 @@ window.APP_CONFIG = {
         <article class="panel"><div class="table-wrap"><table><thead><tr><th>مشتری</th><th>شماره</th><th>موعد پیگیری</th><th>وضعیت</th><th>یادداشت</th></tr></thead><tbody id="followupsBody"><tr><td colspan="5" class="empty">در حال بارگذاری...</td></tr></tbody></table></div></article>
       </section>
 
+      <section id="page-performance" class="page">
+        <div class="page-tools"><div><h1>مرکز هوشمند مدیریت عملکرد و بهره‌وری</h1><p class="muted">تعریف شاخص، هدف‌گذاری مشارکتی، ارزیابی منصفانه و رسیدگی به اعتراض‌ها</p></div><span class="version-chip">V1.0.21</span></div>
+        <div class="performance-note"><b>وضعیت اتصال:</b> این ماژول در نسخه ۱.۰.۱۶ در حالت محلی همین مرورگر فعال است. برای استفاده چندکاربره و همگام‌سازی سازمانی، جداول و سیاست‌های امنیتی سمت سرور (Supabase RLS) باید جداگانه نصب شوند؛ این نسخه ادعای اتصال ابری برای داده‌های عملکرد ندارد.</div>
+        <div class="performance-grid">
+          <article class="performance-stat"><small>شاخص‌های تعریف‌شده</small><strong id="perfMetricCount">۰</strong></article>
+          <article class="performance-stat"><small>اهداف در انتظار تأیید</small><strong id="perfPendingGoals">۰</strong></article>
+          <article class="performance-stat"><small>اهداف تأییدشده</small><strong id="perfApprovedGoals">۰</strong></article>
+          <article class="performance-stat"><small>اعتراض‌های در انتظار رسیدگی</small><strong id="perfOpenAppeals">۰</strong></article>
+        </div>
+        <div class="performance-tabs" role="tablist" aria-label="بخش‌های مدیریت عملکرد">
+          <button type="button" class="active" data-perf-tab="overview">نمای کلی</button><button type="button" data-perf-tab="metrics">شاخص‌های KPI</button><button type="button" data-perf-tab="goals">هدف‌گذاری</button><button type="button" data-perf-tab="appeals">اعتراض به ارزیابی</button><button type="button" data-perf-tab="reports">گزارش‌ها و زمان‌بندی</button>
+        </div>
+        <div id="perf-overview" class="performance-pane active">
+          <article class="panel"><h3>چرخه مدیریت عملکرد</h3><div class="content-grid"><div><b>۱. تعریف شاخص</b><p class="muted">شاخص با واحد، روش محاسبه و منبع داده مشخص تعریف می‌شود.</p></div><div><b>۲. پیشنهاد و تصویب هدف</b><p class="muted">بازاریاب هدف پیشنهادی خود را ثبت می‌کند؛ مدیر آن را بررسی و تأیید یا رد می‌کند.</p></div><div><b>۳. سنجش و ارزیابی</b><p class="muted">عملکرد بر اساس داده‌های موجود و هدف تأییدشده محاسبه می‌شود.</p></div><div><b>۴. بازبینی و تصمیم انسانی</b><p class="muted">پیشنهاد پاداش و تصمیم مدیریتی نیازمند بررسی و تأیید انسانی است.</p></div></div></article>
+          <article class="panel"><h3>قواعد قطعی مصوب</h3><ul><li>بازاریاب می‌تواند هدف شخصی پیشنهاد کند؛ تا زمان تأیید مدیر، هدف فعال نیست.</li><li>امتیاز عملکرد فقط مبنای پیشنهاد پاداش و ارزیابی مدیریتی است؛ تصمیم خودکار صادر نمی‌شود.</li><li>بازاریاب حق اعتراض همراه با توضیح و مدارک دارد.</li><li>زمان‌بندی گزارش‌ها هنوز تعیین نشده و نباید برنامه پیش‌فرضی به‌عنوان تصمیم قطعی اعمال شود.</li></ul></article>
+        </div>
+        <div id="perf-metrics" class="performance-pane">
+          <article class="panel"><div class="panel-head"><div><h3>تعریف شاخص جدید</h3><p class="muted">هر شاخص باید تعریف و واحد روشن داشته باشد.</p></div></div>
+            <form id="perfMetricForm" class="performance-form"><label>عنوان شاخص<input name="name" required maxlength="80" placeholder="مثلاً نرخ تبدیل تماس مؤثر"></label><label>گروه<select name="group"><option>تماس</option><option>کیفیت</option><option>پیگیری</option><option>فروش</option><option>مالی</option></select></label><label>نوع محاسبه<select name="kind"><option value="count">تعداد</option><option value="percent">درصد</option><option value="time">زمان</option><option value="amount">مبلغ</option><option value="quality">کیفی</option></select></label><label>واحد<input name="unit" placeholder="عدد، درصد، دقیقه، تومان"></label><label>جهت مطلوب<select name="direction"><option value="up">بیشتر بهتر است</option><option value="down">کمتر بهتر است</option></select></label><label>منبع داده<input name="source" placeholder="سوابق تماس، فروش، ثبت مدیر..."></label><label class="wide">تعریف / روش محاسبه<textarea name="definition" placeholder="تعریف دقیق شاخص و فرمول محاسبه"></textarea></label><div class="wide"><button class="btn primary" type="submit">＋ ذخیره شاخص</button></div></form>
+          </article>
+          <article class="panel"><h3>فهرست شاخص‌ها</h3><div class="table-wrap"><table class="performance-table"><thead><tr><th>شاخص</th><th>گروه</th><th>نوع</th><th>واحد</th><th>جهت مطلوب</th><th>منبع</th></tr></thead><tbody id="perfMetricsBody"></tbody></table></div></article>
+        </div>
+        <div id="perf-goals" class="performance-pane">
+          <article class="panel"><h3>ثبت پیشنهاد هدف شخصی</h3><p class="muted">بازاریاب می‌تواند هدف پیشنهادی خود را ثبت کند. مدیر باید آن را تأیید کند تا در ارزیابی فعال شود.</p>
+            <form id="perfGoalForm" class="performance-form"><label>نام پیشنهاددهنده<input name="person" required maxlength="100" placeholder="نام بازاریاب"></label><label>شاخص<select name="metric_id" id="perfGoalMetric" required></select></label><label>مقدار هدف<input name="target" type="number" min="0" step="any" required></label><label>دوره هدف<select name="period"><option value="روزانه">روزانه</option><option value="هفتگی">هفتگی</option><option value="ماهانه">ماهانه</option><option value="فصلی">فصلی</option><option value="سالانه">سالانه</option></select></label><label>از تاریخ<input name="start" type="date" required></label><label>تا تاریخ<input name="end" type="date" required></label><label class="wide">دلیل / توضیح پیشنهاد<textarea name="reason" placeholder="توضیح ظرفیت، برنامه یا دلیل پیشنهاد هدف"></textarea></label><div class="wide"><button class="btn primary" type="submit">ارسال برای تأیید مدیر</button></div></form>
+          </article>
+          <article class="panel"><h3>پیشنهادها و وضعیت تصویب</h3><div class="table-wrap"><table class="performance-table"><thead><tr><th>بازاریاب</th><th>شاخص</th><th>هدف</th><th>دوره</th><th>بازه</th><th>وضعیت</th><th>عملیات مدیر</th></tr></thead><tbody id="perfGoalsBody"></tbody></table></div></article>
+        </div>
+        <div id="perf-appeals" class="performance-pane">
+          <article class="panel"><h3>ثبت اعتراض به ارزیابی</h3><p class="muted">توضیح و مدارک خود را ضمیمه کنید. در نسخه محلی، فایل پیوست در حافظه همین مرورگر ذخیره می‌شود.</p>
+            <form id="perfAppealForm" class="performance-form"><label>نام بازاریاب<input name="person" required maxlength="100"></label><label>دوره ارزیابی<input name="period" required placeholder="مثلاً آذر ۱۴۰۵"></label><label>شاخص مورد اعتراض<input name="metric" required placeholder="مثلاً نرخ تبدیل"></label><label>امتیاز / مقدار مورد اعتراض<input name="value" placeholder="مقدار ثبت‌شده یا امتیاز"></label><label class="wide">توضیحات و دلایل اعتراض<textarea name="explanation" required minlength="10" placeholder="شرح دقیق موارد مورد اعتراض و مستندات شما"></textarea></label><label class="wide">مدارک (حداکثر ۳ فایل، هرکدام تا ۱ مگابایت)<input id="perfAppealFiles" type="file" multiple></label><div class="wide"><button class="btn primary" type="submit">ثبت اعتراض و ارسال برای بررسی</button></div></form>
+          </article>
+          <article class="panel"><h3>پیگیری اعتراض‌ها</h3><div class="table-wrap"><table class="performance-table"><thead><tr><th>بازاریاب</th><th>دوره / شاخص</th><th>شرح</th><th>مدارک</th><th>وضعیت</th><th>پاسخ / رسیدگی</th></tr></thead><tbody id="perfAppealsBody"></tbody></table></div></article>
+        </div>
+        <div id="perf-reports" class="performance-pane">
+          <article class="panel"><h3>تنظیم زمان‌بندی گزارش عملکرد</h3><div class="performance-note"><b>تصمیم‌گیری‌نشده:</b> زمان‌بندی تولید گزارش هنوز از سوی مدیرعامل تعیین نشده است. در این نسخه هیچ گزارش زمان‌بندی‌شده‌ای فعال نمی‌شود.</div><p class="muted">در مرحله بعد، مدیرعامل می‌تواند دوره گزارش، زمان اجرا، گیرندگان و نوع خروجی را تعیین کند. تا آن زمان گزارش‌ها فقط با درخواست کاربر تولید خواهند شد.</p><button class="btn secondary" type="button" id="perfManualReportBtn">نمایش خلاصه فعلی</button><div id="perfManualReport" class="muted" style="margin-top:12px"></div></article>
+        </div>
+      </section>
+
       <section id="page-reports" class="page">
         <div class="page-tools"><div><h1>گزارش عملکرد</h1><p class="muted">شاخص‌های اصلی تماس و فروش</p></div><button class="btn ghost" id="exportCalls">↓ خروجی CSV تماس‌ها</button></div>
         <div class="stats-grid"><article class="stat-card"><small>کل تماس‌ها</small><strong id="reportCalls">۰</strong></article><article class="stat-card"><small>تماس موفق</small><strong id="reportSuccess">۰</strong></article><article class="stat-card"><small>پیگیری‌ها</small><strong id="reportFollowups">۰</strong></article><article class="stat-card"><small>فروش ثبت‌شده</small><strong id="reportSales">۰</strong></article></div>
@@ -262,12 +321,13 @@ window.APP_CONFIG = {
         <article class="panel"><h3>تنظیمات تماس</h3><div class="settings-grid"><label>حالت تماس<select id="callMode"><option value="hybrid">ترکیبی (Hybrid)</option><option value="manual">دستی</option><option value="assisted">نیمه‌خودکار</option></select></label><label>فاصله شمارش معکوس (ثانیه)<input id="countdownSeconds" type="number" min="1" max="15" value="3"></label></div><button class="btn primary" id="saveSettings">ذخیره تنظیمات</button></article>
         <article class="panel"><h3>حساب کاربری و دیتاسنتر</h3><p id="settingsAccount" class="muted">از این بخش می‌توانید حساب سازمانی و اتصال دیتاسنتر را مدیریت کنید.</p><p id="settingsConnection" class="muted">در حال بررسی...</p><button class="btn secondary" id="settingsAccountBtn">مدیریت حساب و اتصال</button><p class="hint">آدرس پروژه و کلید عمومی Supabase در ابتدای همین فایل تنظیم شده‌اند. کلید محرمانه service_role نباید در وب‌اپ یا APK قرار گیرد.</p></article>
       </section>
-      <footer class="footer">TeleMarketing CRM <span id="footerVersion">V1.0.14</span> · نسخه اولیه قابل توسعه</footer>
+      <footer class="footer">TeleMarketing CRM <span id="footerVersion">V1.0.21</span> · اصلاح: ۱۴۰۵/۱۰/۰۹ · ورود سازمانی، دعوت امن و چرخه فعال‌سازی اعضا بازطراحی شد</footer>
     </main>
   </div>
 
   <dialog id="accountDialog" class="modal account-modal"><form method="dialog" id="accountDialogClose"><div class="modal-head"><h3>حساب کاربری و دیتاسنتر</h3><button class="icon-btn" value="cancel" aria-label="بستن">×</button></div></form>
     <div class="account-status"><span class="connection-dot"></span><div><b>وضعیت اتصال دیتاسنتر</b><p id="accountConnection" class="muted">در حال بررسی...</p></div></div>
+    <section class="performance-note" style="margin:12px 0"><b>آزمایش ارتباط با سرور</b><p id="apiDiagnosticText" class="muted" style="margin:6px 0">برای بررسی دسترسی مرورگر به API پروژه، آزمایش را اجرا کنید.</p><button id="testApiConnectionBtn" class="btn secondary full" type="button">آزمایش اتصال به دیتاسنتر</button></section>
     <div class="account-profile" id="accountProfile">هنوز وارد حساب سازمانی نشده‌اید.</div>
     <div id="authFeedback" class="auth-feedback" role="status" aria-live="polite"></div>
     <section id="authRecovery" class="auth-recovery hidden"><b>حساب شناسایی شد، اما فضای کاری کامل نشده است.</b><p id="authRecoveryText">برای تکمیل اتصال سازمان، نام شرکت را وارد کنید و دوباره تلاش کنید.</p><label>نام شرکت / سازمان<input id="recoveryOrgName" placeholder="نام شرکت شما"></label><button id="retryWorkspaceBtn" class="btn primary full" type="button">تلاش مجدد برای آماده‌سازی فضای کاری</button><button id="recoveryLogoutBtn" class="btn ghost full" type="button">خروج از حساب</button></section>
@@ -278,7 +338,7 @@ window.APP_CONFIG = {
       <label>نام شرکت / سازمان<input name="organization_name" required placeholder="مثلاً شرکت نمونه"></label>
       <label>نام مدیر سازمان<input name="full_name" required placeholder="نام و نام خانوادگی"></label>
       <label>ایمیل کاری<input name="email" type="email" autocomplete="email" required placeholder="name@company.com"></label>
-      <label>رمز عبور (حداقل ۸ کاراکتر)<input name="password" type="password" minlength="8" autocomplete="new-password" required placeholder="رمز عبور قوی"></label>
+      <label>رمز عبور (حداقل ۱۰ کاراکتر)<input name="password" type="password" minlength="10" autocomplete="new-password" required placeholder="رمز عبور قوی"></label>
       <button class="btn primary full" type="submit">ساخت حساب و فضای کاری سازمان</button>
     </form>
     <form id="loginForm" class="account-login"><h4>ورود به حساب کاربری</h4><p class="muted">برای بارگذاری اطلاعات مرکزی و ادغام آن با اطلاعات همین مرورگر، وارد حساب سازمانی شوید.</p>
@@ -287,7 +347,7 @@ window.APP_CONFIG = {
       <button class="btn primary full" type="submit">ورود به حساب</button>
       <button id="forgotPasswordBtn" class="btn ghost full" type="button">فراموشی رمز عبور / ارسال لینک بازیابی</button>
     </form>
-    <div class="account-foot"><span>نسخه <b id="loginVersion">V1.0.13</b></span><button id="accountLogoutBtn" class="btn danger hidden">خروج از حساب</button></div>
+    <div class="account-foot"><span>نسخه <b id="loginVersion">V1.0.21</b></span><button id="accountLogoutBtn" class="btn danger hidden">خروج از حساب</button></div>
   </dialog>
   <dialog id="leadDialog" class="modal"><form method="dialog" id="leadForm"><div class="modal-head"><h3>ثبت شغل در بانک اطلاعاتی</h3><button class="icon-btn" value="cancel">×</button></div><div class="form-grid"><label>نام کسب‌وکار<input name="business_name" required></label><label>شماره تماس<input name="phone" required></label><label>نام مسئول<input name="contact_name"></label><label>شهر<input name="city"></label><label>استان<input name="province"></label><label>دسته‌بندی شغلی<input name="category"></label><label>گروه اطلاعاتی<input name="group_name" placeholder="مثلاً رستوران‌ها / تهران"></label><label class="span-2">آدرس<input name="address"></label><label class="span-2">توضیحات<textarea name="notes"></textarea></label></div><button class="btn primary full" type="submit">ذخیره مشتری</button></form></dialog>
   <dialog id="importDialog" class="modal import-modal">
@@ -295,7 +355,7 @@ window.APP_CONFIG = {
     <div class="import-top-grid">
       <label>برگه فایل (Sheet)<select id="importSheetSelect"></select></label>
       <label>شماره ردیف عنوان ستون‌ها<input id="importHeaderRow" type="number" min="0" value="1"><small>عدد صفر یعنی فایل عنوان ستون ندارد.</small></label>
-      <label>گروه پیش‌فرض این ورود<input id="importDefaultGroup" placeholder="مثلاً مشاغل تهران - فایل آذر"></label>
+      <label>گروه پیش‌فرض این ورود<input id="importDefaultGroup" placeholder="مثلاً مشاغل تهران - فایل آذر"></label><label>پوشه مقصد<select id="importFolderSelect"><option value="">بدون پوشه / ثبت دستی</option></select></label>
     </div>
     <div class="import-help">ابتدا فایل به‌صورت جدول پیش‌نمایش می‌شود. از منوی هر ستون مشخص کنید آن ستون شامل نام، شماره، آدرس، صنف و سایر اطلاعات است. ستون‌هایی که نگاشت نمی‌کنید نیز حذف نمی‌شوند و در اطلاعات تکمیلی نگهداری می‌شوند.</div>
     <div class="import-stats" id="importStats"><span>در انتظار خواندن فایل...</span></div>
@@ -303,17 +363,24 @@ window.APP_CONFIG = {
     <div class="import-footer"><label class="inline-check"><input id="includeImportDuplicates" type="checkbox"> ردیف‌های تکراری قرمز را هم وارد کن</label><div class="import-actions"><button class="btn ghost" type="button" id="cancelImportBtn">انصراف</button><button class="btn primary" type="button" id="commitImportBtn" disabled>ثبت ردیف‌های معتبر در بانک مشاغل</button></div></div>
     <p class="hint">ردیف‌های فاقد نام یا شماره قابل تماس وارد نمی‌شوند. موارد تکراری پیش‌فرض کنار گذاشته می‌شوند، اما با فعال‌کردن گزینه بالا می‌توانید آن‌ها را نیز ثبت کنید.</p>
   </dialog>
-  <dialog id="personDialog" class="modal"><form id="personForm"><div class="modal-head"><h3>ثبت فرد سازمانی</h3><button class="icon-btn" type="button" id="closePersonDialog">×</button></div><div class="form-grid"><label>نام و نام خانوادگی<input name="full_name" required></label><label>شماره موبایل<input name="phone"></label><label>ایمیل<input name="email" type="email"></label><label>واحد سازمانی<input name="department" placeholder="فروش، مالی، پشتیبانی..."></label><label>سمت / عنوان شغلی<input name="position"></label><label>وضعیت<select name="status"><option value="active">فعال</option><option value="inactive">غیرفعال</option></select></label><label class="span-2">توضیحات<textarea name="notes"></textarea></label></div><button class="btn primary full" type="submit">ذخیره پرونده فرد</button></form></dialog>
+
+  <dialog id="moveFolderDialog" class="modal folder-move-modal">
+    <div class="modal-head"><div><h3>انتقال شماره‌های انتخاب‌شده</h3><p class="muted">پوشه مقصد را از فهرست پوشه‌های همین سازمان انتخاب کنید.</p></div><button class="icon-btn" type="button" id="closeMoveFolderDialog">×</button></div>
+    <div class="folder-move-intro"><span class="folder-move-icon">▣</span><div><b id="moveFolderSelectedCount">۰ شماره انتخاب شده</b><small>انتقال فقط روی شماره‌های انتخاب‌شده انجام می‌شود.</small></div></div>
+    <div id="moveFolderOptions" class="folder-option-list"></div>
+    <div class="folder-move-footer"><button class="btn ghost" type="button" id="cancelMoveFolderBtn">انصراف</button><button class="btn primary" type="button" id="confirmMoveFolderBtn" disabled>تأیید انتقال</button></div>
+  </dialog>
+  <dialog id="personDialog" class="modal"><form id="personForm"><div class="modal-head"><h3>ثبت فرد سازمانی</h3><button class="icon-btn" type="button" id="closePersonDialog">×</button></div><div class="form-grid"><label>نام و نام خانوادگی<input name="full_name" required></label><label>شماره موبایل<input name="phone"></label><label>ایمیل<input name="email" type="email"></label><label>واحد سازمانی<input name="department" placeholder="فروش، مالی، پشتیبانی..."></label><label>سمت / عنوان شغلی<input name="position"></label><label>نقش ورود<select name="account_role"><option value="marketer">بازاریاب</option><option value="supervisor">سرپرست</option></select></label><label>وضعیت<select name="status"><option value="active">فعال</option><option value="inactive">غیرفعال</option></select></label><label class="span-2">توضیحات<textarea name="notes"></textarea></label></div><p class="hint invite-hint">برای ورود این همکار، پس از ذخیره پرونده روی «ارسال دعوت‌نامه» بزنید. لینک امن به ایمیل او ارسال می‌شود و خودش رمز عبورش را تعیین می‌کند؛ مدیر رمز او را نمی‌بیند. نقش «مدیر سازمان» از این فرم قابل اعطا نیست.</p><button class="btn primary full" type="submit">ذخیره پرونده فرد</button></form></dialog>
   <dialog id="campaignDialog" class="modal"><form method="dialog" id="campaignForm"><div class="modal-head"><h3>ایجاد کمپین</h3><button class="icon-btn" value="cancel">×</button></div><label>نام کمپین<input name="name" required></label><label>توضیحات<textarea name="description"></textarea></label><label>بانک شماره<select name="status"><option value="active">فعال</option><option value="paused">متوقف</option></select></label><button class="btn primary full" type="submit">ایجاد کمپین</button></form></dialog>
   <script>
-/* TeleMarketing CRM V1.0.13 — password recovery + auth flow repair + local-first cloud sync */
+/* TeleMarketing CRM V1.0.21 — organization identity and invitation hardening */
 const cfg=window.APP_CONFIG||{};
-const version='V1.0.14';
+const version='V1.0.21';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const fa=n=>Number(n||0).toLocaleString('fa-IR');
 const resultNames={new:'جدید',interested:'علاقه‌مند',followup:'نیازمند پیگیری',not_interested:'عدم تمایل',no_answer:'عدم پاسخگویی',invalid:'شماره نامعتبر',sold:'فروش انجام شد',do_not_call:'عدم تماس'};
 const themes=[['کلاسیک مدرن','#2764e7','#101b35'],['تاریک حرفه‌ای','#56a0ff','#080e1b'],['شیشه‌ای بنفش','#8a6cf0','#29204d'],['شرکتی رسمی','#0756a8','#082b50'],['مینیمال','#3b5b7c','#243649'],['رنگی و شاد','#7a54df','#27234d'],['مدیریتی پیشرفته','#087f9b','#092b40'],['داینامیک','#15a6d8','#102b55'],['هوش مصنوعی','#00a9dc','#061c39'],['طبیعت و آرامش','#32945d','#153e2c'],['لوکس طلایی','#b58a36','#211c18'],['تخت و مدرن','#2463d9','#12345e'],['فین‌تک','#11a7a0','#092d39'],['نقشه و جغرافیا','#2874cb','#15385d'],['لایت و شفاف','#536b8a','#253b56'],['فروش و بازاریابی','#7649d8','#30205a'],['سازمانی و اداری','#1559a5','#142d4a'],['انعطاف‌پذیر','#0c9d94','#173c48'],['سه‌بعدی','#6750d8','#201b49'],['آینده‌نگر','#00b9e8','#071a35']];
-let sb=null,user=null,profile=null,currentLead=null,selectedResult=null,dialActive=false,selectedCampaign=null,countTimer=null,store={businesses:[],organization_people:[],campaigns:[],campaign_leads:[],campaign_marketers:[],call_logs:[],followups:[],sales:[],do_not_call:[],members:[],_org_caches:{},boundOrganizationId:null},dbPromise=null;
+let sb=null,user=null,profile=null,currentLead=null,selectedResult=null,dialActive=false,selectedCampaign=null,countTimer=null,store={businesses:[],organization_people:[],campaigns:[],campaign_leads:[],campaign_marketers:[],call_logs:[],followups:[],sales:[],do_not_call:[],members:[],_org_caches:{},boundOrganizationId:null,performance_metrics:[],performance_goals:[],performance_appeals:[]},dbPromise=null;
 const localUserId='local-workspace-owner';
 function id(){return crypto?.randomUUID?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16)})}
 function now(){return new Date().toISOString()}
@@ -325,28 +392,59 @@ function setConnection(ok,msg){if($('#connectionLabel')){$('#connectionLabel').t
 function openLocalDb(){if(dbPromise)return dbPromise;dbPromise=new Promise(resolve=>{if(!('indexedDB'in window)){resolve(null);return}const req=indexedDB.open('TeleMarketingCRM_V102',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('workspace'))req.result.createObjectStore('workspace',{keyPath:'id'})};req.onsuccess=()=>resolve(req.result);req.onerror=()=>resolve(null)});return dbPromise}
 async function persist(){const db=await openLocalDb();if(db){await new Promise(resolve=>{const tx=db.transaction('workspace','readwrite');tx.objectStore('workspace').put({id:'main',data:store,saved_at:now()});tx.oncomplete=tx.onerror=()=>resolve()})}else{try{localStorage.setItem('tmcrm_workspace_v102',JSON.stringify(store))}catch(e){toast('فضای ذخیره مرورگر پر شده است؛ از اطلاعات خروجی پشتیبان تهیه کنید.')}}}
 async function restore(){const db=await openLocalDb();if(db){const result=await new Promise(resolve=>{const tx=db.transaction('workspace','readonly');const req=tx.objectStore('workspace').get('main');req.onsuccess=()=>resolve(req.result?.data||null);req.onerror=()=>resolve(null)});if(result){store={...store,...result};return}}try{const old=JSON.parse(localStorage.getItem('tmcrm_workspace_v102')||'null');if(old)store={...store,...old}}catch(e){console.warn('Local restore:',e)}}
-function emptyWorkspace(){return {businesses:[],organization_people:[],campaigns:[],campaign_leads:[],campaign_marketers:[],call_logs:[],followups:[],sales:[],do_not_call:[],members:[]}}
+function emptyWorkspace(){return {businesses:[],organization_people:[],campaigns:[],campaign_leads:[],campaign_marketers:[],call_logs:[],followups:[],sales:[],do_not_call:[],members:[],performance_metrics:[],performance_goals:[],performance_appeals:[]}}
 async function switchOrganizationCache(org){const current=store.boundOrganizationId||null;if(current===org)return;const caches=store._org_caches||{};if(current&&current!==org){const previous={...store};delete previous._org_caches;delete previous.boundOrganizationId;caches[current]=previous;const next=caches[org]||emptyWorkspace();store={...emptyWorkspace(),...next,_org_caches:caches,boundOrganizationId:org};await persist();toast('حافظه شرکت قبلی جدا نگه داشته شد؛ اطلاعات آن به این سازمان منتقل نمی‌شود.')}else{store._org_caches=caches;store.boundOrganizationId=org;await persist()}}
 function rows(table){return Array.isArray(store[table])?store[table]:[]}
 function saveRows(table,arr){store[table]=arr;return persist()}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function updateAccountUI(){const configured=ready(),connected=cloudMode();let status=configured?'دیتاسنتر تنظیم شده است؛ برای همگام‌سازی وارد حساب سازمانی شوید.':'اطلاعات اتصال Supabase در ابتدای همین فایل تنظیم نشده است.';if(connected)status='حساب سازمانی فعال است؛ داده‌ها با دیتاسنتر همگام می‌شوند.';else if(user)status='ورود به حساب تأیید شده، اما آماده‌سازی فضای کاری کامل نشده است.';$('#accountConnection').textContent=status;$('#settingsConnection').textContent=status;$('#homeConnectionLabel').textContent=connected?'حساب سازمانی متصل است · اطلاعات مرکزی و محلی همگام شده‌اند':(configured?'حالت فعلی: ذخیره محلی همین مرورگر · اتصال از منوی حساب':'حالت فعلی: ذخیره محلی همین مرورگر · دیتاسنتر هنوز پیکربندی نشده');$('#accountProfile').textContent=user?`${profile?.full_name||user.email} · ${profile?.role==='admin'?'مدیر سازمان':profile?.role==='supervisor'?'سرپرست':'بازاریاب'} · ${profile?.organization_name||'سازمان'}`:'هنوز وارد حساب سازمانی نشده‌اید؛ می‌توانید ابتدا به‌صورت محلی کار کنید.';$('#accountLogoutBtn').classList.toggle('hidden',!user);$('#loginForm').classList.toggle('hidden',!!user||connected);$('#signupForm').classList.toggle('hidden',!!user||connected);$('#authRecovery').classList.toggle('hidden',!user||connected);$('#accountModeText').textContent=connected?'همگام‌سازی ابری فعال':user?'حساب شناسایی شد · فضای کاری نیازمند تکمیل':'حالت محلی فعال';const dataCounts=`${fa(rows('businesses').length)} مشتری · ${fa(rows('organization_people').length)} فرد سازمانی · ${fa(rows('call_logs').length)} سابقه تماس · ${fa(rows('campaigns').length)} کمپین`;$('#accountDataSummary').textContent=connected?`حافظه این مرورگر پس از ادغام با دیتاسنتر: ${dataCounts}. آخرین همگام‌سازی: ${store.lastSyncAt?new Date(store.lastSyncAt).toLocaleString('fa-IR'):'هنوز ثبت نشده'}.`:`اطلاعات ذخیره‌شده فقط در همین مرورگر: ${dataCounts}. برای انتقال به دیتاسنتر، اتصال حساب سازمانی را تکمیل کنید.`;$('#settingsAccount').textContent=connected?'حساب سازمانی متصل است؛ اطلاعات این شرکت در دیتاسنتر و حافظه مرورگر نگهداری می‌شود.':'حالت محلی فعال است؛ برای اتصال به فضای کاری شرکت، از منوی حساب وارد شوید یا فضای کاری را تکمیل کنید.';$('#syncNowBtn').classList.toggle('hidden',!connected);setConnection(connected,status)}
+function updateAccountUI(){const configured=ready(),connected=cloudMode();let status=configured?'تنظیمات دیتاسنتر ثبت شده است؛ برای بررسی دسترسی شبکه، آزمایش اتصال را اجرا کنید.':'اطلاعات اتصال Supabase در ابتدای همین فایل تنظیم نشده است.';if(connected)status='حساب سازمانی فعال است؛ داده‌ها با دیتاسنتر همگام می‌شوند.';else if(user)status='ورود به حساب تأیید شده، اما آماده‌سازی فضای کاری کامل نشده است.';$('#accountConnection').textContent=status;$('#settingsConnection').textContent=status;$('#homeConnectionLabel').textContent=connected?'حساب سازمانی متصل است · اطلاعات مرکزی و محلی همگام شده‌اند':(configured?'حالت فعلی: ذخیره محلی همین مرورگر · اتصال از منوی حساب':'حالت فعلی: ذخیره محلی همین مرورگر · دیتاسنتر هنوز پیکربندی نشده');$('#accountProfile').textContent=user?`${profile?.full_name||user.email} · ${profile?.role==='admin'?'مدیر سازمان':profile?.role==='supervisor'?'سرپرست':'بازاریاب'} · ${profile?.organization_name||'سازمان'}`:'هنوز وارد حساب سازمانی نشده‌اید؛ می‌توانید ابتدا به‌صورت محلی کار کنید.';$('#accountLogoutBtn').classList.toggle('hidden',!user);$('#loginForm').classList.toggle('hidden',!!user||connected);$('#signupForm').classList.toggle('hidden',true);$('#authRecovery').classList.toggle('hidden',!user||connected);$('#accountModeText').textContent=connected?'همگام‌سازی ابری فعال':user?'حساب شناسایی شد · فضای کاری نیازمند تکمیل':'حالت محلی فعال';const dataCounts=`${fa(rows('businesses').length)} مشتری · ${fa(rows('organization_people').length)} فرد سازمانی · ${fa(rows('call_logs').length)} سابقه تماس · ${fa(rows('campaigns').length)} کمپین`;$('#accountDataSummary').textContent=connected?`حافظه این مرورگر پس از ادغام با دیتاسنتر: ${dataCounts}. آخرین همگام‌سازی: ${store.lastSyncAt?new Date(store.lastSyncAt).toLocaleString('fa-IR'):'هنوز ثبت نشده'}.`:`اطلاعات ذخیره‌شده فقط در همین مرورگر: ${dataCounts}. برای انتقال به دیتاسنتر، اتصال حساب سازمانی را تکمیل کنید.`;$('#settingsAccount').textContent=connected?'حساب سازمانی متصل است؛ اطلاعات این شرکت در دیتاسنتر و حافظه مرورگر نگهداری می‌شود.':'حالت محلی فعال است؛ برای اتصال به فضای کاری شرکت، از منوی حساب وارد شوید یا فضای کاری را تکمیل کنید.';$('#syncNowBtn').classList.toggle('hidden',!connected);setConnection(connected,status)}
 function authMessage(message,type='info',details=''){const el=$('#authFeedback');if(!el)return;el.className='auth-feedback show '+type;el.innerHTML='';const main=document.createElement('div');main.textContent=message;el.appendChild(main);if(details){const d=document.createElement('details'),sum=document.createElement('summary'),pre=document.createElement('pre');sum.textContent='جزئیات فنی برای پشتیبانی';pre.textContent=details;pre.style.whiteSpace='pre-wrap';pre.style.direction='ltr';pre.style.textAlign='left';pre.style.fontSize='10px';d.append(sum,pre);el.appendChild(d)}}
-function friendlyAuthError(err){const raw=String(err?.message||err||'خطای نامشخص'),code=String(err?.code||'').toLowerCase(),m=raw.toLowerCase();if(code==='invalid_credentials'||m.includes('invalid login credentials'))return 'ایمیل یا رمز عبور صحیح نیست. هر دو را بررسی کنید؛ رمز به حروف بزرگ و کوچک حساس است.';if(code==='email_not_confirmed'||m.includes('email not confirmed'))return 'ایمیل حساب هنوز تأیید نشده است. صندوق ورودی و پوشه هرزنامه را بررسی کنید و لینک تأیید را بزنید.';if(m.includes('failed to fetch')||m.includes('network')||m.includes('fetch'))return 'ارتباط با دیتاسنتر برقرار نشد. اینترنت، فیلترشکن و تنظیمات اتصال Supabase را بررسی کنید.';if(m.includes('row-level security')||m.includes('permission denied')||m.includes('rls'))return 'حساب شناسایی شد، اما دسترسی دیتابیس اجازه خواندن پروفایل یا ساخت فضای کاری را نمی‌دهد. سیاست‌های دسترسی Supabase باید بررسی شوند.';if(m.includes('create_organization_for_current_user')||m.includes('function')&&m.includes('not found'))return 'تابع ساخت فضای کاری در دیتابیس پیدا نشد یا ورودی آن با برنامه هماهنگ نیست. بخش SQL دیتابیس نیاز به اصلاح دارد.';if(m.includes('0 rows')||m.includes('پروفایل')||m.includes('فضای کاری سازمانی ساخته نشده'))return 'ورود به حساب موفق بود، اما برای این کاربر پروفایل یا سازمان ثبت نشده است. نام شرکت را وارد و آماده‌سازی را دوباره اجرا کنید.';if(m.includes('غیرفعال'))return raw;return 'عملیات کامل نشد: '+raw;}
+function friendlyAuthError(err){const raw=String(err?.message||err||'خطای نامشخص'),code=String(err?.code||'').toLowerCase(),m=raw.toLowerCase();if(code==='invalid_credentials'||m.includes('invalid login credentials'))return 'ایمیل یا رمز عبور صحیح نیست. هر دو را بررسی کنید؛ رمز به حروف بزرگ و کوچک حساس است.';if(code==='email_not_confirmed'||m.includes('email not confirmed'))return 'ایمیل حساب هنوز تأیید نشده است. صندوق ورودی و پوشه هرزنامه را بررسی کنید و لینک تأیید را بزنید.';if(m.includes('غیرفعال'))return 'این حساب توسط مدیر سازمان غیرفعال شده است. برای فعال‌سازی با مدیر سازمان تماس بگیرید.';if(m.includes('failed to fetch')||m.includes('network')||m.includes('fetch'))return 'ارتباط با دیتاسنتر برقرار نشد. اینترنت، فیلترشکن و تنظیمات اتصال Supabase را بررسی کنید.';if(m.includes('row-level security')||m.includes('permission denied')||m.includes('rls'))return 'حساب شناسایی شد، اما دسترسی دیتابیس اجازه خواندن پروفایل یا ساخت فضای کاری را نمی‌دهد. سیاست‌های دسترسی Supabase باید بررسی شوند.';if(m.includes('create_organization_for_current_user')||m.includes('function')&&m.includes('not found'))return 'تابع ساخت فضای کاری در دیتابیس پیدا نشد یا ورودی آن با برنامه هماهنگ نیست. بخش SQL دیتابیس نیاز به اصلاح دارد.';if(m.includes('0 rows')||m.includes('پروفایل')||m.includes('فضای کاری سازمانی ساخته نشده'))return 'ورود به حساب موفق بود، اما برای این کاربر پروفایل یا سازمان ثبت نشده است. نام شرکت را وارد و آماده‌سازی را دوباره اجرا کنید.';if(m.includes('غیرفعال'))return raw;return 'عملیات کامل نشد: '+raw;}
 
+async function testApiConnection(){
+  const btn=$('#testApiConnectionBtn'),out=$('#apiDiagnosticText');
+  if(!ready()){out.textContent='آدرس یا کلید عمومی Supabase تنظیم نشده است.';return}
+  btn.disabled=true;btn.textContent='در حال آزمایش...';out.textContent='در حال ارسال درخواست سلامت به سرور احراز هویت Supabase...';
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),10000);
+  try{
+    const response=await fetch(cfg.SUPABASE_URL+'/auth/v1/health',{method:'GET',headers:{'Accept':'application/json'},cache:'no-store',signal:controller.signal});
+    const body=(await response.text()).slice(0,300);
+    if(response.ok){out.textContent='ارتباط شبکه با سرور پروژه برقرار است (HTTP '+response.status+'). اگر ورود هنوز خطا می‌دهد، کلید عمومی، تنظیمات Auth و درخواست ورود باید جداگانه بررسی شوند.';}
+    else{out.textContent='سرور پاسخ داد، اما وضعیت HTTP '+response.status+' دریافت شد. پاسخ: '+(body||'بدون متن')+'؛ این مورد با قطع کامل شبکه متفاوت است.';}
+  }catch(err){
+    if(err?.name==='AbortError')out.textContent='درخواست پس از ۱۰ ثانیه پاسخ نگرفت؛ احتمال اختلال مسیر شبکه، DNS، VPN یا محدودیت مرورگر وجود دارد.';
+    else out.textContent='مرورگر نتوانست به API پروژه دسترسی پیدا کند ('+(err?.message||String(err))+'). DNS، VPN، افزونه‌های مسدودکننده و روش اجرای فایل را بررسی کنید.';
+  }finally{clearTimeout(timer);btn.disabled=false;btn.textContent='آزمایش دوباره اتصال به دیتاسنتر'}
+}
 function openAccount(){updateAccountUI();$('#homeMenu').classList.add('hidden');$('#accountDialog').showModal();if(cloudMode())safeSync()}
 function showApp(page='dashboard'){const p=activeProfile();$('#homeView').classList.add('hidden');$('#appView').classList.remove('hidden');$('#sideName').textContent=p.full_name||p.email||'فضای کاری';$('#welcomeName').textContent=p.full_name||'همکار';$('#sideRole').textContent=cloudMode()?(p.role==='admin'?'مدیر سازمان':p.role==='supervisor'?'سرپرست':'بازاریاب'):'حالت محلی · مدیر';$('#sideAvatar').textContent=($('#sideName').textContent||'م').slice(0,1);$('#topAvatar').textContent=$('#sideAvatar').textContent;$$('.admin-only').forEach(x=>x.classList.toggle('hidden',cloudMode()&&p.role==='marketer'));setConnection(cloudMode(),cloudMode()?'متصل به دیتاسنتر':'ذخیره محلی این مرورگر');loadDashboard();navigate(page)}
 function enterModule(page){if(cloudMode()&&profile?.role==='marketer'&&page==='team'){toast('CRM سازمانی افراد فقط برای مدیر و سرپرست در دسترس است.');return}showApp(page)}
-function navigate(page){$$('.page').forEach(x=>x.classList.remove('active'));$('#page-'+page)?.classList.add('active');$$('.nav-item').forEach(x=>x.classList.toggle('active',x.dataset.page===page));const labels={dashboard:'داشبورد',leads:'بانک مشاغل و CRM',campaigns:'کمپین‌ها',team:'CRM سازمانی افراد',dialer:'مرکز تماس',followups:'پیگیری‌ها',reports:'گزارش‌ها',settings:'تنظیمات و قالب‌ها'};$('#pageTitle').textContent=labels[page]||page;$('#sidebar').classList.remove('open');if(page==='leads')loadLeads();if(page==='campaigns')loadCampaigns();if(page==='team')loadTeam();if(page==='followups')loadFollowups();if(page==='reports')loadReports()}
-async function getProfile(){const {data,error}=await sb.from('profiles').select('*,organizations(name)').eq('id',user.id).single();if(error)throw new Error(error.message.includes('0 rows')?'برای این حساب هنوز فضای کاری سازمانی ساخته نشده است. از بخش ثبت‌نام مدیر سازمان استفاده کنید.':error.message);profile={...data,organization_name:data.organizations?.name};if(!profile.is_active)throw new Error('حساب کاربری شما غیرفعال است.');if(!profile.organization_id)throw new Error('این حساب هنوز به یک سازمان متصل نشده است؛ مدیر دیتاسنتر باید فضای سازمانی را تکمیل کند.')}
+function navigate(page){$$('.page').forEach(x=>x.classList.remove('active'));$('#page-'+page)?.classList.add('active');$$('.nav-item').forEach(x=>x.classList.toggle('active',x.dataset.page===page));const labels={dashboard:'داشبورد',leads:'بانک مشاغل و CRM',campaigns:'کمپین‌ها',team:'CRM سازمانی افراد',dialer:'مرکز تماس',followups:'پیگیری‌ها',reports:'گزارش‌ها',performance:'مدیریت عملکرد و بهره‌وری',settings:'تنظیمات و قالب‌ها'};$('#pageTitle').textContent=labels[page]||page;$('#sidebar').classList.remove('open');if(page==='leads')loadLeads();if(page==='campaigns')loadCampaigns();if(page==='team')loadTeam();if(page==='followups')loadFollowups();if(page==='reports')loadReports();if(page==='performance')renderPerformance()}
+async function getProfile(){
+  if(!sb||!user?.id)throw new Error('نشست ورود معتبر نیست؛ دوباره وارد حساب شوید.');
+  const {data:profileData,error:profileError}=await sb.from('profiles').select('*').eq('id',user.id).single();
+  if(profileError){
+    if(profileError.code==='PGRST116'||String(profileError.message||'').includes('0 rows'))throw new Error('برای این حساب پروفایل سازمانی ثبت نشده است. مدیر سازمان باید پروفایل را ایجاد یا تکمیل کند.');
+    throw new Error('خواندن پروفایل کاربر ناموفق بود: '+profileError.message);
+  }
+  if(!profileData)throw new Error('پروفایل کاربر از دیتابیس دریافت نشد.');
+  if(!profileData.is_active)throw new Error('حساب کاربری شما غیرفعال است.');
+  if(!profileData.organization_id)throw new Error('این حساب هنوز به یک سازمان متصل نشده است؛ مدیر دیتاسنتر باید فضای سازمانی را تکمیل کند.');
+  const {data:organizationData,error:organizationError}=await sb.from('organizations').select('name').eq('id',profileData.organization_id).single();
+  if(organizationError){
+    if(organizationError.code==='PGRST116'||String(organizationError.message||'').includes('0 rows'))throw new Error('پروفایل دریافت شد، اما سازمان متصل به این حساب پیدا نشد یا اجازه مشاهده آن وجود ندارد.');
+    throw new Error('خواندن اطلاعات سازمان ناموفق بود: '+organizationError.message);
+  }
+  if(!organizationData)throw new Error('اطلاعات سازمان متصل به حساب دریافت نشد.');
+  profile={...profileData,organization_name:organizationData.name||''};
+}
 function mergeById(local,remote){const map=new Map();for(const r of remote||[])if(r?.id)map.set(r.id,r);for(const l of local||[]){if(!l?.id)continue;const r=map.get(l.id);const lt=Date.parse(l.updated_at||l.created_at||0)||0,rt=Date.parse(r?.updated_at||r?.created_at||0)||0;if(!r||lt>rt)map.set(l.id,l)}return [...map.values()]}
 function timestamp(r){return Date.parse(r?.updated_at||r?.created_at||0)||0}
 async function pullTable(table){const {data,error}=await sb.from(table).select('*').limit(10000);if(error)throw error;return data||[]}
 async function uploadNewer(table,local,remote,key='id'){const rm=new Map((remote||[]).map(r=>[key==='id'?r.id:`${r.campaign_id}:${r.business_id}`,r]));const outgoing=[];for(const row of local||[]){const k=key==='id'?row.id:`${row.campaign_id}:${row.business_id}`,old=rm.get(k);if(!old||timestamp(row)>timestamp(old))outgoing.push(row)}if(outgoing.length){const conflict=key==='id'?'id':'campaign_id,business_id';const {error}=await sb.from(table).upsert(outgoing,{onConflict:conflict});if(error)throw new Error(`همگام‌سازی ${table}: ${error.message}`)}}
 async function syncLocalAndCloud(){if(!cloudMode())return;const org=profile.organization_id,uid=user.id;await switchOrganizationCache(org);
   // دریافت اول، مقایسه زمان تغییر و سپس ارسال فقط رکوردهای جدیدتر یا فاقد شناسه در مرکز.
-  const tables=['businesses','organization_people','campaigns','campaign_leads','call_logs','followups','sales','do_not_call'];const remote={};for(const t of tables)remote[t]=await pullTable(t);
-  const localBusinesses=rows('businesses').map(x=>({...x,organization_id:org,created_by:uid,updated_at:x.updated_at||x.created_at||now()}));
+  const tables=['organization_people','campaigns','campaign_leads','call_logs','followups','sales','do_not_call'];const remote={};for(const t of tables)remote[t]=await pullTable(t);
   const localPeople=rows('organization_people').map(x=>({...x,organization_id:org,created_by:uid,updated_at:x.updated_at||x.created_at||now()}));
   const localCampaigns=rows('campaigns').map(x=>({...x,organization_id:org,created_by:uid,updated_at:x.updated_at||x.created_at||now()}));
   const localCampaignLeads=rows('campaign_leads').map(x=>({...x,organization_id:org,updated_at:x.updated_at||x.created_at||now()}));
@@ -354,7 +452,6 @@ async function syncLocalAndCloud(){if(!cloudMode())return;const org=profile.orga
   const localFollowups=rows('followups').map(x=>({...x,organization_id:org,marketer_id:uid}));
   const localSales=rows('sales').map(x=>({...x,organization_id:org,marketer_id:uid}));
   const localDnc=rows('do_not_call').map(x=>({...x,organization_id:org,created_by:uid}));
-  await uploadNewer('businesses',localBusinesses,remote.businesses);
   await uploadNewer('organization_people',localPeople,remote.organization_people);
   await uploadNewer('campaigns',localCampaigns,remote.campaigns);
   await uploadNewer('campaign_leads',localCampaignLeads,remote.campaign_leads,'pair');
@@ -365,7 +462,7 @@ async function syncLocalAndCloud(){if(!cloudMode())return;const org=profile.orga
   const knownPhones=new Set(remote.do_not_call.map(x=>x.phone));
   const newDnc=localDnc.filter(x=>!knownPhones.has(x.phone));
   if(newDnc.length){const {error}=await sb.from('do_not_call').insert(newDnc);if(error)throw new Error('همگام‌سازی do_not_call: '+error.message)}
-  for(const t of ['businesses','organization_people','campaigns','call_logs','followups','sales','do_not_call'])store[t]=mergeById(rows(t),await pullTable(t));
+  for(const t of ['organization_people','campaigns','call_logs','followups','sales','do_not_call'])store[t]=mergeById(rows(t),await pullTable(t));
   const remoteCL=await pullTable('campaign_leads');const clMap=new Map();for(const x of [...rows('campaign_leads'),...remoteCL])clMap.set(`${x.campaign_id}:${x.business_id}`,x);store.campaign_leads=[...clMap.values()];
   store.lastSyncAt=now();await persist();toast('همگام‌سازی انجام شد؛ اطلاعات محلی و مرکزی ادغام شدند.');updateAccountUI();
 }
@@ -376,11 +473,64 @@ async function addLead(obj){const row={id:id(),...obj,status:'new',do_not_call:f
 async function loadCampaigns(){if(cloudMode()){const {data,error}=await sb.from('campaigns').select('*').order('created_at',{ascending:false});if(!error){store.campaigns=mergeById(rows('campaigns'),data||[]);await persist();renderCampaigns(data||[]);return}toast(error.message)}renderCampaigns(rows('campaigns').sort((a,b)=>timestamp(b)-timestamp(a)))}
 function renderCampaigns(data){$('#campaignList').innerHTML=(data||[]).map(c=>`<article class="campaign-card"><span class="tag ${c.status}">${c.status==='active'?'فعال':'متوقف'}</span><h3>${esc(c.name)}</h3><p class="muted">${esc(c.description||'بدون توضیحات')}</p><small class="muted">${new Date(c.created_at).toLocaleDateString('fa-IR')}</small></article>`).join('')||'<div class="panel empty">هنوز کمپینی ثبت نشده است.</div>'}
 async function loadTeam(){if(cloudMode()){const [peopleRes,usersRes]=await Promise.all([sb.from('organization_people').select('*').order('created_at',{ascending:false}).limit(2000),sb.from('profiles').select('*').order('created_at',{ascending:false}).limit(500)]);if(peopleRes.error){toast('دریافت دفتر افراد: '+peopleRes.error.message)}else{store.organization_people=mergeById(rows('organization_people'),peopleRes.data||[]);await persist();renderPeople(peopleRes.data||[])}if(usersRes.error){toast(usersRes.error.message);return}$('#teamBody').innerHTML=(usersRes.data||[]).map(p=>`<tr><td>${esc(p.full_name||'—')}</td><td>${esc(p.email||'—')}</td><td>${p.role==='admin'?'مدیر سازمان':p.role==='supervisor'?'سرپرست':'بازاریاب'}</td><td><span class="tag ${p.is_active?'interested':'not_interested'}">${p.is_active?'فعال':'غیرفعال'}</span></td><td>${new Date(p.created_at).toLocaleDateString('fa-IR')}</td></tr>`).join('')||'<tr><td colspan="5" class="empty">حساب کاربری ثبت نشده است.</td></tr>';return}renderPeople(rows('organization_people'));$('#teamBody').innerHTML='<tr><td colspan="5" class="empty">این فضا هنوز محلی است؛ حساب‌های ورود سازمانی پس از ایجاد حساب مدیر و اتصال دیتاسنتر نمایش داده می‌شوند.</td></tr>'}
-function renderPeople(data){$('#peopleBody').innerHTML=(data||[]).map(p=>`<tr><td><b>${esc(p.full_name)}</b></td><td>${esc(p.phone||'—')}</td><td>${esc(p.department||'—')}</td><td>${esc(p.position||'—')}</td><td>${esc(p.email||'—')}</td><td><span class="tag ${p.status==='active'?'interested':'not_interested'}">${p.status==='active'?'فعال':'غیرفعال'}</span></td></tr>`).join('')||'<tr><td colspan="6" class="empty">هنوز فردی ثبت نشده است.</td></tr>'}
-async function addOrganizationPerson(obj){const row={id:id(),...obj,created_by:cloudMode()?user.id:localUserId,created_at:now(),updated_at:now()};if(cloudMode()){const {error}=await sb.from('organization_people').insert({...row,organization_id:profile.organization_id});if(error)throw error}store.organization_people=[row,...rows('organization_people')];await persist();toast('پرونده فرد '+(cloudMode()?'در دیتاسنتر و مرورگر':'در همین مرورگر')+' ذخیره شد');renderPeople(rows('organization_people'))}
+function inviteStateLabel(p){
+ let s=p.invite_status||'not_invited';
+ if(s==='sent'&&p.invite_expires_at&&Date.parse(p.invite_expires_at)<Date.now())s='expired';
+ return ({not_invited:'دعوت‌نشده',sent:'در انتظار فعال‌سازی',accepted:'فعال‌شده',expired:'دعوت منقضی‌شده',failed:'ارسال ناموفق',revoked:'لغوشده'})[s]||'وضعیت نامشخص';
+}
+function renderPeople(data){
+ $('#peopleBody').innerHTML=(data||[]).map(p=>{
+  const state=p.invite_status||'not_invited',role=p.account_role==='supervisor'?'سرپرست':'بازاریاب';
+  const actionLabel=state==='sent'?'ارسال مجدد دعوت':state==='accepted'?'بازیابی رمز':state==='revoked'?'دعوت مجدد':state==='failed'?'تلاش مجدد':'ارسال دعوت‌نامه';
+  const actionDisabled=!p.email||p.status==='inactive';
+  return `<tr><td><b>${esc(p.full_name)}</b></td><td>${esc(p.phone||'—')}</td><td>${esc(p.department||'—')}</td><td>${esc(p.position||'—')}<div class="muted">${role}</div></td><td>${esc(p.email||'—')}</td><td><span class="tag ${p.status==='active'?'interested':'not_interested'}">${p.status==='active'?'فعال':'غیرفعال'}</span></td><td>${p.email?`<span class="invite-state invite-${esc(state)}">${inviteStateLabel(p)}</span><button class="btn secondary" type="button" data-invite-person="${esc(p.id)}" ${actionDisabled?'disabled':''}>${actionLabel}</button>${p.invite_sent_at?`<div class="invite-status">آخرین ارسال: ${new Date(p.invite_sent_at).toLocaleString('fa-IR')}</div>`:''}`:'<span class="muted">ایمیل ثبت نشده</span>'}</td></tr>`;
+ }).join('')||'<tr><td colspan="7" class="empty">هنوز فردی ثبت نشده است.</td></tr>';
+ $$('[data-invite-person]').forEach(b=>b.onclick=()=>sendMemberInvite(b.dataset.invitePerson));
+}
+async function addOrganizationPerson(obj){const row={id:id(),account_role:['marketer','supervisor'].includes(obj.account_role)?obj.account_role:'marketer',invite_status:'not_invited',...obj,created_by:cloudMode()?user.id:localUserId,created_at:now(),updated_at:now()};if(cloudMode()){const {error}=await sb.from('organization_people').insert({...row,organization_id:profile.organization_id});if(error)throw error}store.organization_people=[row,...rows('organization_people')];await persist();toast('پرونده فرد '+(cloudMode()?'در دیتاسنتر و مرورگر':'در همین مرورگر')+' ذخیره شد');renderPeople(rows('organization_people'));return row}
+async function sendMemberInvite(personId){
+ if(!cloudMode()||profile?.role!=='admin'){toast('ارسال دعوت‌نامه فقط برای مدیر فعال سازمان مجاز است.');return}
+ const person=rows('organization_people').find(x=>x.id===personId);
+ if(!person){toast('پرونده فرد پیدا نشد؛ فهرست را به‌روزرسانی کنید.');return}
+ if(!person.email||!String(person.email).includes('@')){toast('برای این فرد یک ایمیل معتبر ثبت کنید.');return}
+ if(person.status==='inactive'){toast('فرد غیرفعال است؛ ابتدا وضعیت پرونده را فعال کنید.');return}
+ const btn=$(`[data-invite-person="${CSS.escape(personId)}"]`);if(btn){btn.disabled=true;btn.textContent='در حال ارسال...'}
+ try{
+  const {data,error}=await sb.functions.invoke('invite-organization-member',{body:{action:'invite',person_id:personId}});
+  if(error){let detail=error.message||'خطای تابع دعوت';try{const payload=await error.context?.json();if(payload?.error)detail=payload.error}catch(_){}throw new Error(detail)}
+  if(data?.error)throw new Error(data.error);
+  if(!data?.recovery){person.invite_status='sent';person.invite_sent_at=data.sent_at||now();person.auth_user_id=data.user_id||person.auth_user_id;}
+  await persist();renderPeople(rows('organization_people'));
+  toast(data?.recovery?'لینک بازیابی رمز برای '+person.email+' ارسال شد.':'دعوت‌نامه برای '+person.email+' ارسال شد. فرد باید ایمیل را تأیید و رمز شخصی‌اش را تعیین کند.');
+ }catch(err){
+  const msg=err?.message||String(err);
+  if(/404|not found|function/i.test(msg))toast('تابع امن دعوت روی Supabase منتشر نشده است. تابع امن دعوت V1.0.21 را در Supabase منتشر کنید.');
+  else toast('ارسال دعوت‌نامه ناموفق بود: '+msg);
+ }finally{if(btn&&btn.isConnected){btn.disabled=false;btn.textContent='ارسال دعوت‌نامه'}}
+}
 async function loadFollowups(){if(cloudMode()){const {data,error}=await sb.from('followups').select('*,businesses(business_name,phone)').order('due_at').limit(300);if(!error){store.followups=mergeById(rows('followups'),data||[]);await persist();renderFollowups(data||[]);return}toast(error.message)}const list=rows('followups').map(f=>({...f,businesses:rows('businesses').find(b=>b.id===f.business_id)})).sort((a,b)=>Date.parse(a.due_at)-Date.parse(b.due_at));renderFollowups(list)}
 function renderFollowups(data){$('#followupsBody').innerHTML=(data||[]).map(f=>`<tr><td>${esc(f.businesses?.business_name||'—')}</td><td>${esc(f.businesses?.phone||'—')}</td><td>${new Date(f.due_at).toLocaleString('fa-IR')}</td><td><span class="tag">${f.status==='done'?'انجام‌شده':'باز'}</span></td><td>${esc(f.notes||'—')}</td></tr>`).join('')||'<tr><td colspan="5" class="empty">پیگیری ثبت‌شده‌ای وجود ندارد.</td></tr>'}
 async function loadReports(){let data=rows('call_logs');if(cloudMode()){const r=await sb.from('call_logs').select('result');if(!r.error)data=r.data||[]}$('#reportCalls').textContent=fa(data.length);$('#reportSuccess').textContent=fa(data.filter(x=>['interested','sold'].includes(x.result)).length);$('#reportFollowups').textContent=fa(data.filter(x=>x.result==='followup').length);$('#reportSales').textContent=fa(data.filter(x=>x.result==='sold').length)}
+/* ================= V1.0.21 Performance Center ================= */
+const perfStatusText={pending:'در انتظار تأیید',approved:'تأییدشده',rejected:'ردشده',review:'در حال بررسی',resolved:'رسیدگی‌شده'};
+function perfMetricName(mid){return rows('performance_metrics').find(x=>x.id===mid)?.name||'شاخص حذف‌شده'}
+function perfCanManage(){return !cloudMode()||['admin','supervisor'].includes(profile?.role)}
+function renderPerformance(){
+ const metrics=rows('performance_metrics'),goals=rows('performance_goals'),appeals=rows('performance_appeals');
+ $('#perfMetricCount').textContent=fa(metrics.length);$('#perfPendingGoals').textContent=fa(goals.filter(x=>x.status==='pending').length);$('#perfApprovedGoals').textContent=fa(goals.filter(x=>x.status==='approved').length);$('#perfOpenAppeals').textContent=fa(appeals.filter(x=>!['resolved','rejected'].includes(x.status)).length);
+ $('#perfMetricsBody').innerHTML=metrics.map(m=>`<tr><td><b>${esc(m.name)}</b><div class="muted">${esc(m.definition||'')}</div></td><td>${esc(m.group)}</td><td>${esc(({count:'تعداد',percent:'درصد',time:'زمان',amount:'مبلغ',quality:'کیفی'})[m.kind]||m.kind)}</td><td>${esc(m.unit||'—')}</td><td>${m.direction==='down'?'کمتر بهتر':'بیشتر بهتر'}</td><td>${esc(m.source||'—')}</td></tr>`).join('')||'<tr><td colspan="6" class="performance-empty">هنوز شاخصی تعریف نشده است.</td></tr>';
+ $('#perfGoalMetric').innerHTML=metrics.map(m=>`<option value="${esc(m.id)}">${esc(m.name)}</option>`).join('')||'<option value="">ابتدا شاخص تعریف کنید</option>';
+ $('#perfGoalsBody').innerHTML=goals.map(g=>`<tr><td>${esc(g.person)}</td><td>${esc(perfMetricName(g.metric_id))}</td><td>${fa(g.target)}</td><td>${esc(g.period)}</td><td>${esc(g.start)} تا ${esc(g.end)}</td><td><span class="performance-tag ${g.status}">${perfStatusText[g.status]||g.status}</span>${g.manager_note?`<div class="muted">${esc(g.manager_note)}</div>`:''}</td><td>${g.status==='pending'&&perfCanManage()?`<div class="performance-actions"><button class="approve" data-goal-action="approve" data-id="${esc(g.id)}">تأیید</button><button class="reject" data-goal-action="reject" data-id="${esc(g.id)}">رد</button></div>`:'—'}</td></tr>`).join('')||'<tr><td colspan="7" class="performance-empty">پیشنهادی ثبت نشده است.</td></tr>';
+ $('#perfAppealsBody').innerHTML=appeals.map(a=>`<tr><td>${esc(a.person)}</td><td>${esc(a.period)}<div class="muted">${esc(a.metric)} · ${esc(a.value||'')}</div></td><td>${esc(a.explanation)}</td><td>${(a.attachments||[]).map((f,i)=>`<a href="${f.data}" download="${encodeURIComponent(f.name)}">${esc(f.name)}</a>`).join('<br>')||'—'}</td><td><span class="performance-tag ${a.status}">${perfStatusText[a.status]||a.status}</span></td><td>${a.response?esc(a.response):'—'}${perfCanManage()&&!['resolved','rejected'].includes(a.status)?`<div class="performance-actions"><button data-appeal-action="review" data-id="${esc(a.id)}">در حال بررسی</button><button class="approve" data-appeal-action="resolve" data-id="${esc(a.id)}">ثبت پاسخ</button></div>`:''}</td></tr>`).join('')||'<tr><td colspan="6" class="performance-empty">اعتراضی ثبت نشده است.</td></tr>';
+}
+$$('[data-perf-tab]').forEach(b=>b.addEventListener('click',()=>{$$('[data-perf-tab]').forEach(x=>x.classList.toggle('active',x===b));$$('.performance-pane').forEach(x=>x.classList.toggle('active',x.id==='perf-'+b.dataset.perfTab))}));
+$('#perfMetricForm').addEventListener('submit',async e=>{e.preventDefault();const o=Object.fromEntries(new FormData(e.target));if(!perfCanManage()){toast('فقط مدیر مجاز می‌تواند شاخص تعریف کند.');return}if(!o.name.trim()){toast('عنوان شاخص را وارد کنید.');return}store.performance_metrics=[{id:id(),...o,created_at:now(),created_by:activeProfile().id},...rows('performance_metrics')];await persist();e.target.reset();renderPerformance();toast('شاخص KPI در حافظه محلی ذخیره شد.');});
+$('#perfGoalForm').addEventListener('submit',async e=>{e.preventDefault();const o=Object.fromEntries(new FormData(e.target));if(!o.metric_id){toast('ابتدا یک شاخص تعریف کنید.');return}if(new Date(o.end)<new Date(o.start)){toast('تاریخ پایان نمی‌تواند قبل از تاریخ شروع باشد.');return}const goal={id:id(),...o,target:Number(o.target),status:'pending',created_at:now(),created_by:activeProfile().id,manager_note:''};store.performance_goals=[goal,...rows('performance_goals')];await persist();e.target.reset();renderPerformance();toast('پیشنهاد هدف ثبت شد؛ تا تأیید مدیر فعال نیست.');});
+$('#perfGoalsBody').addEventListener('click',async e=>{const b=e.target.closest('[data-goal-action]');if(!b)return;if(!perfCanManage()){toast('مجوز تأیید هدف را ندارید.');return}const g=rows('performance_goals').find(x=>x.id===b.dataset.id);if(!g)return;let note=prompt(b.dataset.goalAction==='approve'?'یادداشت تأیید (اختیاری):':'دلیل رد پیشنهاد:','');if(note===null)return;if(b.dataset.goalAction==='reject'&&!note.trim()){toast('برای رد هدف، دلیل را وارد کنید.');return}store.performance_goals=rows('performance_goals').map(x=>x.id===g.id?{...x,status:b.dataset.goalAction==='approve'?'approved':'rejected',manager_note:note,reviewed_at:now(),reviewed_by:activeProfile().id}:x);await persist();renderPerformance();toast(b.dataset.goalAction==='approve'?'هدف تأیید و فعال شد.':'پیشنهاد هدف رد شد.');});
+$('#perfAppealForm').addEventListener('submit',async e=>{e.preventDefault();const o=Object.fromEntries(new FormData(e.target)),files=[...($('#perfAppealFiles').files||[])];if(files.length>3){toast('حداکثر سه فایل انتخاب کنید.');return}const attachments=[];for(const f of files){if(f.size>1024*1024){toast('حجم هر فایل باید حداکثر یک مگابایت باشد: '+f.name);return}const data=await new Promise((resolve,reject)=>{const rd=new FileReader();rd.onload=()=>resolve(rd.result);rd.onerror=reject;rd.readAsDataURL(f)});attachments.push({name:f.name,size:f.size,type:f.type,data})}const appeal={id:id(),...o,status:'pending',attachments,created_at:now(),created_by:activeProfile().id,response:'',reviewed_by:null,reviewed_at:null};store.performance_appeals=[appeal,...rows('performance_appeals')];try{await persist()}catch(err){toast('ذخیره اعتراض کامل نشد: '+err.message);return}e.target.reset();renderPerformance();toast('اعتراض و مدارک در حافظه محلی ثبت شد.');});
+$('#perfAppealsBody').addEventListener('click',async e=>{const b=e.target.closest('[data-appeal-action]');if(!b)return;if(!perfCanManage()){toast('مجوز رسیدگی به اعتراض را ندارید.');return}const a=rows('performance_appeals').find(x=>x.id===b.dataset.id);if(!a)return;if(b.dataset.appealAction==='review'){store.performance_appeals=rows('performance_appeals').map(x=>x.id===a.id?{...x,status:'review',reviewed_by:activeProfile().id,reviewed_at:now()}:x)}else{const response=prompt('پاسخ مستدل مدیر را وارد کنید:');if(!response||!response.trim()){toast('ثبت پاسخ مستدل الزامی است.');return}store.performance_appeals=rows('performance_appeals').map(x=>x.id===a.id?{...x,status:'resolved',response,reviewed_by:activeProfile().id,reviewed_at:now()}:x)}await persist();renderPerformance();toast('وضعیت رسیدگی اعتراض به‌روزرسانی شد.');});
+$('#perfManualReportBtn').onclick=()=>{const goals=rows('performance_goals'),appeals=rows('performance_appeals'),metrics=rows('performance_metrics');$('#perfManualReport').textContent=`خلاصه فعلی: ${fa(metrics.length)} شاخص، ${fa(goals.length)} پیشنهاد هدف (${fa(goals.filter(x=>x.status==='approved').length)} تأییدشده)، ${fa(appeals.length)} اعتراض. این خلاصه فقط از داده‌های محلی همین مرورگر ساخته شده است.`};
+
 async function nextLead(){if(cloudMode()){if(!ready())throw new Error('تنظیمات دیتاسنتر ناقص است.');const {data,error}=await sb.rpc('claim_next_lead',{p_campaign_id:selectedCampaign});if(error)throw error;const row=Array.isArray(data)?data[0]:data;if(!row||!row.business_id)throw new Error('شماره آماده‌ای در کمپین‌های مجاز پیدا نشد.');const {data:lead,error:e}=await sb.from('businesses').select('*').eq('id',row.business_id).single();if(e)throw e;currentLead={...lead,assignment_id:row.assignment_id};}else{const allowed=rows('campaign_leads');let pool=rows('businesses').filter(b=>!b.do_not_call&&!['do_not_call','sold'].includes(b.status));if(allowed.length)pool=pool.filter(b=>allowed.some(cl=>cl.business_id===b.id&&cl.status==='queued'&&(!selectedCampaign||cl.campaign_id===selectedCampaign)));if(!pool.length)throw new Error('مشتری آماده تماس پیدا نشد؛ ابتدا مشتری و کمپین ثبت کنید.');const lead=pool[Math.floor(Math.random()*pool.length)];currentLead={...lead,assignment_id:id(),_campaign_id:allowed.find(x=>x.business_id===lead.id&&x.status==='queued')?.campaign_id||null};}
   $('#dialLeadName').textContent=currentLead.business_name;$('#dialLeadPhone').textContent=currentLead.phone;$('#dialLeadMeta').textContent=[currentLead.category,currentLead.city,currentLead.contact_name].filter(Boolean).join(' · ');$('#callLink').href='tel:'+currentLead.phone;$('#callLink').classList.remove('disabled');$('#saveCall').disabled=false;selectedResult=null;$$('.result-option').forEach(x=>x.classList.remove('selected'));$('#callNotes').value='';$('#followupAt').value='';toast('شماره به شما اختصاص یافت.')}
 async function saveCall(){if(!currentLead||!selectedResult){toast('ابتدا مشتری و نتیجه تماس را انتخاب کنید.');return}const created=now(),note=$('#callNotes').value,followAt=$('#followupAt').value?new Date($('#followupAt').value).toISOString():null;if(cloudMode()){const payload={assignment_id:currentLead.assignment_id,p_business_id:currentLead.id,p_result:selectedResult,p_notes:note,p_followup_at:followAt};const {error}=await sb.rpc('complete_call',payload);if(error){toast('ثبت تماس ناموفق: '+error.message);return}}else{const log={id:id(),business_id:currentLead.id,marketer_id:localUserId,marketer_name:'فضای کاری محلی',result:selectedResult,notes:note,created_at:created};store.call_logs=[log,...rows('call_logs')];store.businesses=rows('businesses').map(b=>b.id===currentLead.id?{...b,status:selectedResult,updated_at:created,do_not_call:selectedResult==='do_not_call'||b.do_not_call}:b);if(followAt||selectedResult==='followup')store.followups=[{id:id(),business_id:currentLead.id,marketer_id:localUserId,call_log_id:log.id,due_at:followAt||new Date(Date.now()+86400000).toISOString(),notes:note,status:'open',created_at:created},...rows('followups')];if(selectedResult==='sold')store.sales=[{id:id(),business_id:currentLead.id,marketer_id:localUserId,call_log_id:log.id,status:'pending',created_at:created},...rows('sales')];if(selectedResult==='do_not_call'&&!rows('do_not_call').some(x=>x.phone===currentLead.phone))store.do_not_call=[{id:id(),phone:currentLead.phone,reason:'درخواست عدم تماس',created_at:created},...rows('do_not_call')];if(currentLead._campaign_id)store.campaign_leads=rows('campaign_leads').map(x=>x.campaign_id===currentLead._campaign_id&&x.business_id===currentLead.id?{...x,status:'completed',updated_at:created}:x);await persist()}
@@ -393,7 +543,13 @@ async function finishAuthenticatedSession(sessionUser,{organizationName=null,suc
   const pending=localStorage.getItem('tm_pending_org_name')||organizationName||user.user_metadata?.organization_name;
   $('#recoveryOrgName').value=pending||'';
   if(pending){try{await initializeOrganization(pending);localStorage.removeItem('tm_pending_org_name')}catch(err){console.warn('Organization initialization:',err);authMessage('حساب شناسایی شد، اما ساخت یا بازیابی فضای کاری خطا داد. در حال بررسی پروفایل موجود...','info',`${err.code||''} ${err.message||err}`)}}
-  try{await getProfile()}catch(err){profile=null;updateAccountUI();$('#authRecoveryText').textContent=friendlyAuthError(err);authMessage('احراز هویت موفق بود، اما ورود به محیط مدیریت کامل نشد. علت در بخش زیر توضیح داده شده است.','error',`${err.code||''} ${err.message||err}`);throw err}
+  try{await getProfile()}catch(err){
+    profile=null;
+    try{await sb.auth.signOut()}catch(signoutErr){console.warn('Sign out after profile rejection:',signoutErr)}
+    user=null;updateAccountUI();
+    authMessage(friendlyAuthError(err),'error',`${err.code||''} ${err.message||err}`);
+    throw err;
+  }
   updateAccountUI();authMessage('پروفایل سازمانی تأیید شد؛ در حال همگام‌سازی اطلاعات...','info');
   let synced=false;try{synced=await safeSync()}catch(err){console.warn('Cloud sync:',err)}
   updateAccountUI();if($('#accountDialog').open)$('#accountDialog').close();$('#loginPassword').value='';showApp('dashboard');toast(synced?successMessage:'ورود موفق بود؛ فضای کاری باز شد، اما همگام‌سازی کامل نشد.');
@@ -403,24 +559,26 @@ async function retryWorkspaceSetup(){if(!user||!sb)return;const btn=$('#retryWor
 let passwordRecoverySession=null,passwordRecoveryReady=false,passwordRecoverySettled=false;
 function isPasswordRecoveryCallback(){
  const q=new URLSearchParams(location.search),h=new URLSearchParams(location.hash.replace(/^#/,''));
- return q.has('code')||q.get('type')==='recovery'||h.get('type')==='recovery'||(h.has('access_token')&&h.get('type')==='recovery')||q.has('error')||h.has('error');
+ const type=q.get('type')||h.get('type')||'';
+ return q.has('code')||['recovery','invite','signup','magiclink'].includes(type)||(h.has('access_token')&&['recovery','invite','signup','magiclink'].includes(type))||q.has('error')||h.has('error');
 }
 function recoveryMessage(message,type=''){const el=$('#passwordRecoveryMessage');if(el){el.textContent=message;el.className='recovery-message '+type}}
 function activatePasswordRecovery(session){
  if(!session)return;passwordRecoverySession=session;passwordRecoveryReady=true;passwordRecoverySettled=true;
  $('#passwordRecoveryView').classList.add('active');$('#passwordRecoveryForm').classList.remove('hidden');
- recoveryMessage('لینک بازیابی تأیید شد. رمز جدید را وارد کنید.','success');
+ const q=new URLSearchParams(location.search),h=new URLSearchParams(location.hash.replace(/^#/,'')),isInvite=(q.get('type')==='invite'||h.get('type')==='invite');recoveryMessage(isInvite?'دعوت‌نامه تأیید شد. رمز عبور دلخواه خودتان را تعیین کنید.':'لینک بازیابی تأیید شد. رمز جدید را وارد کنید.','success');
 }
-function showRecoveryPending(){passwordRecoverySettled=false;$('#passwordRecoveryView').classList.add('active');$('#passwordRecoveryForm').classList.add('hidden');recoveryMessage('در حال بررسی لینک بازیابی و تأیید نشست...');}
+function showRecoveryPending(){passwordRecoverySettled=false;$('#passwordRecoveryView').classList.add('active');$('#passwordRecoveryForm').classList.add('hidden');recoveryMessage('در حال بررسی لینک دعوت یا بازیابی و تأیید نشست...');}
 $('#passwordRecoveryForm').addEventListener('submit',async e=>{
- e.preventDefault();if(!passwordRecoveryReady||!sb){recoveryMessage('نشست بازیابی معتبر نیست. از صفحه ورود دوباره درخواست بازیابی بدهید.','error');return;}
+ e.preventDefault();if(!passwordRecoveryReady||!sb){recoveryMessage('نشست فعال‌سازی معتبر نیست. لینک دعوت/بازیابی را دوباره از ایمیل باز کنید.','error');return;}
  const p=$('#newRecoveryPassword').value,c=$('#confirmRecoveryPassword').value,btn=$('#saveRecoveryPasswordBtn');
- if(p.length<8){recoveryMessage('رمز عبور باید حداقل ۸ کاراکتر باشد.','error');return;}
+ if(p.length<10){recoveryMessage('رمز عبور باید حداقل ۱۰ کاراکتر باشد.','error');return;}
  if(p!==c){recoveryMessage('رمز عبور و تکرار آن یکسان نیستند.','error');return;}
  btn.disabled=true;btn.textContent='در حال ذخیره...';
  try{
   const {error}=await sb.auth.updateUser({password:p});if(error)throw error;
-  recoveryMessage('رمز عبور با موفقیت تغییر کرد. اکنون با ایمیل و رمز جدید وارد شوید.','success');
+  try{await sb.rpc('complete_member_invitation')}catch(markErr){console.warn('Invitation acceptance marker:',markErr)}
+  recoveryMessage('رمز عبور با موفقیت ثبت شد. اکنون با ایمیل و رمز جدید وارد شوید.','success');
   passwordRecoveryReady=false;$('#passwordRecoveryForm').classList.add('hidden');
   await sb.auth.signOut();
   history.replaceState({},document.title,location.pathname);
@@ -437,7 +595,8 @@ async function init(){
   $('#todayText').textContent=new Date().toLocaleDateString('fa-IR',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
   if(localStorage.getItem('tm_theme'))document.body.dataset.theme=localStorage.getItem('tm_theme');
   $('#countdownSeconds').value=localStorage.getItem('tm_countdown')||3;$('#callMode').value=localStorage.getItem('tm_call_mode')||'hybrid';renderThemes();await restore();
-  if(window.supabase&&ready()){sb=window.supabase.createClient(cfg.SUPABASE_URL,cfg.SUPABASE_ANON_KEY,{auth:{detectSessionInUrl:true,flowType:'pkce',persistSession:true,autoRefreshToken:true}});sb.auth.onAuthStateChange((event,session)=>{if(event==='PASSWORD_RECOVERY'&&session)activatePasswordRecovery(session)});setConnection(true,'آماده اتصال به دیتاسنتر')}
+  $('#testApiConnectionBtn')?.addEventListener('click',testApiConnection);
+  if(window.supabase&&ready()){sb=window.supabase.createClient(cfg.SUPABASE_URL,cfg.SUPABASE_ANON_KEY,{auth:{detectSessionInUrl:true,persistSession:true,autoRefreshToken:true}});sb.auth.onAuthStateChange((event,session)=>{if(event==='PASSWORD_RECOVERY'&&session)activatePasswordRecovery(session)});setConnection(true,'کلاینت تنظیم شده؛ اتصال واقعی هنوز آزمایش نشده است')}
   else setConnection(false,'ذخیره محلی فعال؛ تنظیمات دیتاسنتر تکمیل نشده است');
   updateAccountUI();
   /* Single-file edition: service worker disabled because no separate sw.js is uploaded. */
@@ -451,7 +610,7 @@ async function init(){
       else setTimeout(()=>{if(!passwordRecoverySettled)recoveryMessage('نشست بازیابی دریافت نشد. لینک را مستقیماً از ایمیل جدید باز کنید؛ اگر منقضی شده، دوباره از گزینه فراموشی رمز درخواست بدهید.','error')},5000);
     }else if(data?.session){
       try{await finishAuthenticatedSession(data.session.user,{successMessage:'حساب قبلی بازیابی شد؛ فضای کاری آماده است.'})}
-      catch(e){console.error(e);user=data.session.user;profile=null;updateAccountUI();$('#accountDialog').showModal();$('#authRecoveryText').textContent=friendlyAuthError(e);authMessage('حساب شناسایی شد، اما آماده‌سازی فضای کاری کامل نشد.','error',`${e.code||''} ${e.message||e}`)}
+      catch(e){console.error(e);user=null;profile=null;updateAccountUI();$('#accountDialog').showModal();authMessage(friendlyAuthError(e),'error',`${e.code||''} ${e.message||e}`)}
     }
   }
 }
@@ -473,7 +632,8 @@ $('#forgotPasswordBtn').onclick=async()=>{
   const btn=$('#forgotPasswordBtn');btn.disabled=true;btn.textContent='در حال ارسال لینک بازیابی...';
   authMessage('در حال درخواست ایمیل بازیابی رمز از دیتاسنتر...','info');
   try{
-    const redirectTo='https://alipour09011060951-dev.github.io/app.crm/';
+    const redirectTo=cfg.APP_REDIRECT_URL||((location.protocol==='http:'||location.protocol==='https:')?location.origin+location.pathname:'');
+  if(!redirectTo){authMessage('برای ارسال لینک بازیابی، برنامه باید روی دامنه HTTPS میزبانی شود؛ اجرای file:// پشتیبانی نمی‌شود.','error');btn.disabled=false;btn.textContent='فراموشی رمز عبور / ارسال لینک بازیابی';return;}
     const {error}=await sb.auth.resetPasswordForEmail(email,{redirectTo});
     if(error)throw error;
     authMessage('درخواست بازیابی ثبت شد. صندوق ورودی، هرزنامه و پوشه تبلیغات ایمیل را بررسی کنید. لینک به همین صفحه اصلی بازمی‌گردد و فرم تعیین رمز جدید در همین فایل نمایش داده می‌شود.','success');
@@ -485,7 +645,7 @@ $('#signupForm').onsubmit=async e=>{
   e.preventDefault();if(!ready()){authMessage('اتصال دیتاسنتر تنظیم نشده است؛ URL و کلید عمومی Supabase را در ابتدای فایل بررسی کنید.','error');return}
   const btn=e.submitter;if(btn)btn.disabled=true;
   const f=new FormData(e.target),org=String(f.get('organization_name')||'').trim(),name=String(f.get('full_name')||'').trim(),email=String(f.get('email')||'').trim(),password=String(f.get('password')||'');
-  if(password.length<8){authMessage('رمز عبور باید حداقل ۸ کاراکتر باشد.','error');if(btn)btn.disabled=false;return}
+  if(password.length<10){authMessage('رمز عبور باید حداقل ۱۰ کاراکتر باشد.','error');if(btn)btn.disabled=false;return}
   try{
     authMessage('در حال ساخت حساب کاربری...','info');if(btn){btn.disabled=true;btn.textContent='در حال ساخت حساب...'}const {data,error}=await sb.auth.signUp({email,password,options:{data:{full_name:name,organization_name:org}}});
     if(error)throw error;
@@ -509,11 +669,11 @@ $('#addLeadBtn').onclick=()=>$('#leadDialog').showModal();$('#leadForm').onsubmi
 $('#importBtn').onclick=()=>$('#csvFile').click();$('#csvFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;const txt=await f.text(),lines=txt.replace(/^\uFEFF/,'').split(/\r?\n/).filter(Boolean);const parse=s=>s.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/).map(x=>x.trim().replace(/^"|"$/g,'').replace(/""/g,'"'));const headers=parse(lines.shift()).map(x=>x.toLowerCase());const ix=k=>headers.findIndex(h=>h===k||h.includes(k));const rowsIn=lines.map(line=>{const c=parse(line);return {business_name:c[ix('نام')>=0?ix('نام'):ix('business')]||c[0],phone:c[ix('شماره')>=0?ix('شماره'):ix('phone')]||c[1]}}).filter(x=>x.business_name&&x.phone).map(x=>({...x,id:id(),status:'new',created_at:now(),updated_at:now(),created_by:cloudMode()?user.id:localUserId}));if(!rowsIn.length){toast('ردیف قابل شناسایی پیدا نشد؛ ستون نام و شماره لازم است.');return}if(cloudMode()){const {error}=await sb.from('businesses').insert(rowsIn.map(x=>({...x,organization_id:profile.organization_id})));if(error){toast(error.message);return}}store.businesses=[...rowsIn,...rows('businesses')];await persist();if(rows('campaigns').length){const active=rows('campaigns').find(c=>c.status==='active');if(active){const links=rowsIn.map(b=>({campaign_id:active.id,business_id:b.id,status:'queued',created_at:now(),updated_at:now()}));if(cloudMode()){const {error:linkError}=await sb.from('campaign_leads').insert(links.map(x=>({...x,organization_id:profile.organization_id})));if(linkError){toast('مشتریان ثبت شدند، اما اتصال به کمپین ناموفق بود: '+linkError.message)}}store.campaign_leads=[...links,...rows('campaign_leads')]}await persist()}toast(`${fa(rowsIn.length)} رکورد ${cloudMode()?'در دیتاسنتر و مرورگر':'در همین مرورگر'} ذخیره شد`);loadLeads();loadDashboard();e.target.value=''};
 $('#leadSearch').oninput=()=>loadLeads();$('#leadStatusFilter').onchange=()=>loadLeads();$('#refreshLeads').onclick=loadLeads;
 $('#addCampaignBtn').onclick=()=>$('#campaignDialog').showModal();$('#campaignForm').onsubmit=async e=>{e.preventDefault();const o=Object.fromEntries(new FormData(e.target)),camp={id:id(),...o,created_by:cloudMode()?user.id:localUserId,created_at:now(),updated_at:now()};if(cloudMode()){const {error}=await sb.from('campaigns').insert({...camp,organization_id:profile.organization_id});if(error){toast(error.message);return}}store.campaigns=[camp,...rows('campaigns')];const leadLinks=rows('businesses').map(b=>({campaign_id:camp.id,business_id:b.id,status:'queued',created_at:now(),updated_at:now()}));if(cloudMode()&&leadLinks.length){const {error:linkError}=await sb.from('campaign_leads').insert(leadLinks.map(x=>({...x,organization_id:profile.organization_id})));if(linkError){toast('کمپین ساخته شد، اما اتصال مشتریان ناموفق بود: '+linkError.message)}}store.campaign_leads=[...leadLinks,...rows('campaign_leads')];await persist();$('#campaignDialog').close();e.target.reset();loadCampaigns();toast('کمپین ایجاد شد'+(cloudMode()?' و در دیتاسنتر ثبت شد':' و محلی ذخیره شد'))};
-$('#teamRefresh').onclick=loadTeam;$('#addPersonBtn').onclick=()=>$('#personDialog').showModal();$('#closePersonDialog').onclick=()=>$('#personDialog').close();$('#personForm').onsubmit=async e=>{e.preventDefault();try{await addOrganizationPerson(Object.fromEntries(new FormData(e.target)));$('#personDialog').close();e.target.reset()}catch(err){toast(err.message)}};$('#refreshFollowups').onclick=loadFollowups;$('#startDialer').onclick=async()=>{dialActive=true;$('#startDialer').disabled=true;$('#stopDialer').disabled=false;try{await nextLead()}catch(e){toast(e.message);dialActive=false;$('#startDialer').disabled=false;$('#stopDialer').disabled=true}};$('#stopDialer').onclick=()=>{dialActive=false;clearInterval(countTimer);$('#countdown').textContent='فعالیت متوقف شد';$('#startDialer').disabled=false;$('#stopDialer').disabled=true};$$('.result-option').forEach(b=>b.onclick=()=>{selectedResult=b.dataset.result;$$('.result-option').forEach(x=>x.classList.toggle('selected',x===b))});$('#saveCall').onclick=saveCall;
+$('#teamRefresh').onclick=loadTeam;$('#addPersonBtn').onclick=()=>$('#personDialog').showModal();$('#closePersonDialog').onclick=()=>$('#personDialog').close();$('#personForm').onsubmit=async e=>{e.preventDefault();try{await addOrganizationPerson(Object.fromEntries(new FormData(e.target)));$('#personDialog').close();e.target.reset()}catch(err){toast(err.message)}};$('#closeMoveFolderDialog').onclick=()=>$('#moveFolderDialog').close();$('#cancelMoveFolderBtn').onclick=()=>$('#moveFolderDialog').close();$('#confirmMoveFolderBtn').onclick=confirmMoveSelectedBusinesses;$('#moveSelectedBusinessesBtn').onclick=bulkMoveBusinesses;$('#archiveSelectedBusinessesBtn').onclick=bulkArchiveBusinesses;$('#refreshFollowups').onclick=loadFollowups;$('#startDialer').onclick=async()=>{dialActive=true;$('#startDialer').disabled=true;$('#stopDialer').disabled=false;try{await nextLead()}catch(e){toast(e.message);dialActive=false;$('#startDialer').disabled=false;$('#stopDialer').disabled=true}};$('#stopDialer').onclick=()=>{dialActive=false;clearInterval(countTimer);$('#countdown').textContent='فعالیت متوقف شد';$('#startDialer').disabled=false;$('#stopDialer').disabled=true};$$('.result-option').forEach(b=>b.onclick=()=>{selectedResult=b.dataset.result;$$('.result-option').forEach(x=>x.classList.toggle('selected',x===b))});$('#saveCall').onclick=saveCall;
 $('#callMode').onchange=e=>$('#dialerMode').textContent=e.target.value==='manual'?'دستی':e.target.value==='assisted'?'نیمه‌خودکار':'ترکیبی';$('#saveSettings').onclick=()=>{localStorage.setItem('tm_countdown',$('#countdownSeconds').value);localStorage.setItem('tm_call_mode',$('#callMode').value);toast('تنظیمات ذخیره شد')};
 $('#exportCalls').onclick=async()=>{let data=rows('call_logs');if(cloudMode()){const {data:remote,error}=await sb.from('call_logs').select('*').limit(5000);if(error){toast(error.message);return}data=remote||[]}const cols=['business_id','marketer_id','result','notes','created_at'];const csv=[cols.join(','),...(data||[]).map(r=>cols.map(c=>'"'+String(r[c]??'').replace(/"/g,'""')+'"').join(','))].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+csv],{type:'text/csv;charset=utf-8'}));a.download='call-logs.csv';a.click();URL.revokeObjectURL(a.href)};
 
-/* ================= V1.0.13 Business Bank / Customer CRM ================= */
+/* ================= V1.0.21 Business Bank / Customer CRM ================= */
 let activeBankView='businesses';
 let importState=null;
 let selectedBankIds=new Set();
@@ -540,7 +700,7 @@ function customerHistoryMap(){const map=new Map();for(const log of rows('call_lo
 function dateFa(v){return v?new Date(v).toLocaleDateString('fa-IR'):'—'}
 function refreshGroupFilter(){const el=$('#groupFilter');if(!el)return;const keep=el.value;const groups=[...new Set(rows('businesses').map(x=>String(x.group_name||'').trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fa'));el.innerHTML='<option value="">همه گروه‌ها</option>'+groups.map(g=>`<option value="${esc(g)}">${esc(g)}</option>`).join('');el.value=groups.includes(keep)?keep:''}
 function setBankView(view){activeBankView=view;$('#businessBankView').classList.toggle('hidden',view!=='businesses');$('#customerBankView').classList.toggle('hidden',view!=='customers');$('#bankBusinessesTab').classList.toggle('active',view==='businesses');$('#bankCustomersTab').classList.toggle('active',view==='customers');$('#leadStatusFilter').classList.toggle('hidden',view==='businesses');renderBankTables()}
-function renderBankTables(){
+function renderBankTablesLocal(){
  const q=String($('#leadSearch')?.value||'').trim().toLowerCase(),group=$('#groupFilter')?.value||'',status=$('#leadStatusFilter')?.value||'';
  const all=rows('businesses');
  const matches=b=>{const text=[b.business_name,b.phone,b.phone2,b.city,b.province,b.address,b.category,b.group_name,b.contact_name].join(' ').toLowerCase();return (!q||text.includes(q))&&(!group||b.group_name===group)};
@@ -550,7 +710,7 @@ function renderBankTables(){
  $('#businessBankCount').textContent=fa(all.length);$('#customerBankCount').textContent=fa(all.filter(b=>hist.has(b.id)||(b.status&&b.status!=='new')).length);
  $('#businessBankBody').innerHTML=bank.map(b=>`<tr><td><input type="checkbox" data-bank-select="${esc(b.id)}" ${selectedBankIds.has(b.id)?'checked':''}></td><td><b>${esc(b.business_name||'—')}</b></td><td>${esc(b.phone||'—')}</td><td>${esc(b.phone2||'—')}</td><td>${esc([b.city,b.province].filter(Boolean).join(' / ')||'—')}</td><td>${esc(b.category||'—')}</td><td><span class="tag">${esc(b.group_name||'بدون گروه')}</span></td><td><button class="btn ghost" onclick="window.viewLead('${esc(b.id)}')">پرونده</button></td></tr>`).join('')||'<tr><td colspan="8" class="empty">در بانک اطلاعاتی مشاغل رکوردی وجود ندارد. از دکمه ورود Excel / CSV استفاده کنید.</td></tr>';
  $('#customerBankBody').innerHTML=customers.map(b=>{const h=hist.get(b.id)||{calls:0,lastCall:null,lastResult:'',followups:0};return `<tr><td><b>${esc(b.business_name||'—')}</b></td><td>${esc(b.phone||'—')}</td><td>${esc(b.city||'—')}</td><td>${esc(b.category||'—')}</td><td>${fa(h.calls)}</td><td>${dateFa(h.lastCall)}</td><td><span class="tag ${esc(h.lastResult||b.status||'new')}">${esc(resultNames[h.lastResult]||resultNames[b.status]||'ثبت سابقه')}</span></td><td><button class="btn ghost" onclick="window.viewLead('${esc(b.id)}')">پرونده</button></td></tr>`}).join('')||'<tr><td colspan="8" class="empty">هنوز هیچ شغلی سابقه مکالمه یا پیگیری ندارد.</td></tr>';
- $('#selectedBusinessCount').textContent=fa(selectedBankIds.size)+' انتخاب';
+ updateBulkActionVisibility();
 }
 async function loadLeads(){
  if(cloudMode()){
@@ -647,13 +807,143 @@ function setupBusinessBank(){
  $('#importHeaderRow').onchange=e=>{if(!importState)return;importState.headerRow=Math.max(0,Math.min(activeSheetRows().length,Number(e.target.value)||0));initColumnMapping();renderImportPreview()};
  $('#importDefaultGroup').oninput=()=>{if(importState)setImportStats()};$('#includeImportDuplicates').onchange=setImportStats;
  $$('[data-bank-view]').forEach(b=>b.onclick=()=>setBankView(b.dataset.bankView));$('#leadSearch').oninput=renderBankTables;$('#groupFilter').onchange=renderBankTables;$('#leadStatusFilter').onchange=renderBankTables;$('#refreshLeads').onclick=loadLeads;
- $('#businessBankBody').onchange=e=>{const x=e.target.closest('[data-bank-select]');if(!x)return;if(x.checked)selectedBankIds.add(x.dataset.bankSelect);else selectedBankIds.delete(x.dataset.bankSelect);$('#selectedBusinessCount').textContent=fa(selectedBankIds.size)+' انتخاب'};
- $('#selectAllBusinesses').onchange=e=>{$$('#businessBankBody [data-bank-select]').forEach(x=>{x.checked=e.target.checked;if(e.target.checked)selectedBankIds.add(x.dataset.bankSelect);else selectedBankIds.delete(x.dataset.bankSelect)});$('#selectedBusinessCount').textContent=fa(selectedBankIds.size)+' انتخاب'};
+ $('#businessBankBody').onchange=e=>{const x=e.target.closest('[data-bank-select]');if(!x)return;if(x.checked)selectedBankIds.add(x.dataset.bankSelect);else selectedBankIds.delete(x.dataset.bankSelect);updateBulkActionVisibility()};
+ $('#selectAllBusinesses').onchange=e=>{$$('#businessBankBody [data-bank-select]').forEach(x=>{x.checked=e.target.checked;if(e.target.checked)selectedBankIds.add(x.dataset.bankSelect);else selectedBankIds.delete(x.dataset.bankSelect)});updateBulkActionVisibility()};
  $('#assignGroupBtn').onclick=async()=>{const group=$('#bulkGroupName').value.trim(),ids=[...selectedBankIds];if(!group){toast('نام گروه را وارد کنید.');return}if(!ids.length){toast('ابتدا ردیف‌های موردنظر را انتخاب کنید.');return}if(cloudMode()){const {error}=await sb.from('businesses').update({group_name:group,updated_at:now()}).in('id',ids);if(error){toast('اعمال گروه ناموفق بود: '+error.message);return}}store.businesses=rows('businesses').map(b=>ids.includes(b.id)?{...b,group_name:group,updated_at:now()}:b);await persist();selectedBankIds.clear();$('#bulkGroupName').value='';$('#selectAllBusinesses').checked=false;toast('گروه روی رکوردهای انتخاب‌شده اعمال شد.');refreshGroupFilter();renderBankTables()};
  $('#addLeadBtn').onclick=()=>$('#leadDialog').showModal();$('#leadForm').onsubmit=async e=>{e.preventDefault();const obj=Object.fromEntries(new FormData(e.target));try{await addLead(obj);$('#leadDialog').close();e.target.reset()}catch(err){toast(err.message)}};
 }
 
+// ===== PARSNIROO V1.0.21: server-side business repository =====
+let bankPage=0, bankTotal=0, bankFolders=[], bankImports=[], bankPageRows=[];
+const bankPageLimit=()=>Math.max(50,Math.min(200,Number($('#businessPageSize')?.value||100)));
+function bankAdmin(){return cloudMode()&&profile?.role==='admin'}
+function bankEscapeFilter(v){return String(v??'').replace(/[(),]/g,' ').replace(/[%_]/g,' ').trim()}
+async function loadBankFolders(){
+ if(!cloudMode())return;
+ const {data,error}=await sb.from('business_folders').select('id,name,parent_id').eq('organization_id',profile.organization_id).order('name');
+ if(error)throw error;bankFolders=data||[];
+ const el=$('#businessFolderFilter'),keep=el.value;el.innerHTML='<option value="">همه پوشه‌ها</option>'+bankFolders.map(x=>`<option value="${esc(x.id)}">${esc(x.name)}</option>`).join('');if(bankFolders.some(x=>x.id===keep))el.value=keep;
+ const imp=$('#importFolderSelect'),old=imp?.value||'';if(imp)imp.innerHTML='<option value="">بدون پوشه / ثبت دستی</option>'+bankFolders.map(x=>`<option value="${esc(x.id)}">${esc(x.name)}</option>`).join('');if(imp&&bankFolders.some(x=>x.id===old))imp.value=old;
+}
+async function loadBankImports(){
+ if(!cloudMode()||!bankAdmin()){bankImports=[];const el=$('#businessImportFilter');if(el)el.innerHTML='<option value="">فایل‌های ورودی (فقط مدیر)</option>';return;}
+ const {data,error}=await sb.from('business_imports').select('id,file_name,status,total_rows,inserted_rows,folder_id,created_at').eq('organization_id',profile.organization_id).order('created_at',{ascending:false}).limit(500);
+ if(error)throw error;bankImports=data||[];
+ const el=$('#businessImportFilter'),keep=el.value;el.innerHTML='<option value="">همه فایل‌های ورودی</option>'+bankImports.map(x=>`<option value="${esc(x.id)}">${esc(x.file_name)} · ${fa(x.inserted_rows||0)}</option>`).join('');if(bankImports.some(x=>x.id===keep))el.value=keep;
+}
+function renderBankRows(rows0){
+ bankPageRows=rows0||[];
+ const folderMap=new Map(bankFolders.map(x=>[x.id,x.name])),importMap=new Map(bankImports.map(x=>[x.id,x.file_name]));
+ $('#businessBankBody').innerHTML=bankPageRows.map(b=>`<tr><td><input type="checkbox" data-bank-select="${esc(b.id)}" ${selectedBankIds.has(b.id)?'checked':''}></td><td><b>${esc(b.business_name||'—')}</b></td><td>${esc(b.phone||'—')}</td><td>${esc(b.phone2||'—')}</td><td>${esc([b.city,b.province].filter(Boolean).join(' / ')||'—')}</td><td>${esc(b.category||'—')}</td><td><span class="tag">${esc(folderMap.get(b.folder_id)||'بدون پوشه')}</span><small class="muted">${esc(importMap.get(b.import_id)||'ثبت دستی')}</small></td><td><button class="btn ghost" onclick="window.viewLead('${esc(b.id)}')">پرونده</button></td></tr>`).join('')||'<tr><td colspan="8" class="empty">رکوردی مطابق فیلترها پیدا نشد.</td></tr>';
+ updateBulkActionVisibility();
+ $('#businessPageSummary').textContent=`${fa(bankTotal)} رکورد · صفحه ${fa(bankPage+1)} از ${fa(Math.max(1,Math.ceil(bankTotal/bankPageLimit())))}`;
+ $('#businessPrevPage').disabled=bankPage<=0;$('#businessNextPage').disabled=(bankPage+1)*bankPageLimit()>=bankTotal;
+ $('#businessBankCount').textContent=fa(bankTotal);
+}
+async function renderBankTables(){
+ if(activeBankView==='customers'){renderBankTablesLocal();return}
+ if(!cloudMode()){ // Local-only mode retains the original local renderer.
+  const q=String($('#leadSearch')?.value||'').trim().toLowerCase(),all=rows('businesses');const bank=all.filter(b=>[b.business_name,b.phone,b.phone2,b.city,b.province,b.address,b.category,b.group_name].join(' ').toLowerCase().includes(q));renderBankRows(bank.slice(0,bankPageLimit()));bankTotal=bank.length;return;
+ }
+ const limit=bankPageLimit(),offset=bankPage*limit,q=bankEscapeFilter($('#leadSearch')?.value||''),folder=$('#businessFolderFilter').value,imp=$('#businessImportFilter').value,group=$('#groupFilter').value,status=$('#leadStatusFilter').value,arch=$('#businessArchiveFilter').value;
+ let query=sb.from('businesses').select('id,business_name,phone,phone2,city,province,category,group_name,folder_id,import_id,status,created_at,updated_at,archived_at',{count:'exact'}).order('created_at',{ascending:false}).range(offset,offset+limit-1);
+ query=arch==='archived'?query.not('archived_at','is',null):query.is('archived_at',null);
+ if(folder)query=query.eq('folder_id',folder);if(imp)query=query.eq('import_id',imp);if(group)query=query.eq('group_name',group);if(status)query=query.eq('status',status);
+ if(q)query=query.or(['business_name','phone','phone2','city','province','category','address','contact_name'].map(k=>`${k}.ilike.%${q}%`).join(','));
+ const {data,error,count}=await query;if(error){toast('دریافت مخزن ناموفق بود: '+error.message);return}bankTotal=count||0;renderBankRows(data||[]);
+}
+async function loadLeads(){
+ if(cloudMode()){
+  try{await loadBankFolders();await loadBankImports();await renderBankTables();}
+  catch(e){console.error('V1.0.21 repository:',e);toast('خطا در دریافت پوشه‌ها یا مخزن: '+e.message)}
+  // History is loaded only for the customer view and never used to hydrate the full business bank.
+  if(activeBankView==='customers'){
+   const {data,error}=await sb.from('call_logs').select('id,business_id,result,created_at,notes').order('created_at',{ascending:false}).limit(500);
+   if(!error)store.call_logs=data||[];
+   const {data:f}=await sb.from('followups').select('id,business_id,due_at,created_at,status,notes').order('created_at',{ascending:false}).limit(500);store.followups=f||[];
+   const historyIds=[...new Set([...(store.call_logs||[]).map(x=>x.business_id),...(store.followups||[]).map(x=>x.business_id)].filter(Boolean))];
+   if(historyIds.length){const {data:hb}=await sb.from('businesses').select('*').in('id',historyIds);if(hb)store.businesses=hb;}
+   renderBankTablesLocal();
+  }
+ }else{refreshGroupFilter();renderBankTables()}
+}
+async function createBankFolder(){
+ if(!bankAdmin()){toast('ساخت پوشه فقط برای مدیر سازمان مجاز است.');return}
+ const name=prompt('نام پوشه جدید را وارد کنید:');if(!name||!name.trim())return;
+ const {error}=await sb.from('business_folders').insert({organization_id:profile.organization_id,name:name.trim(),created_by:user.id});if(error){toast('ساخت پوشه ناموفق بود: '+error.message);return}await loadBankFolders();toast('پوشه ساخته شد.');
+}
+let selectedMoveFolderId=null;
+function updateBulkActionVisibility(){
+ const count=selectedBankIds.size,has=count>0,move=$('#moveSelectedBusinessesBtn'),archive=$('#archiveSelectedBusinessesBtn');
+ $('#selectedBusinessCount').textContent=fa(count)+' انتخاب';
+ if(move)move.classList.toggle('hidden',!has);
+ if(archive){archive.classList.toggle('hidden',!has);archive.textContent=$('#businessArchiveFilter')?.value==='archived'?'بازیابی انتخابی':'بایگانی انتخابی';}
+}
+function renderMoveFolderOptions(){
+ const box=$('#moveFolderOptions');if(!box)return;
+ const opts=[{id:'',name:'بدون پوشه',desc:'انتقال رکوردها به فهرست اصلی بدون پوشه',icon:'▤'},...bankFolders.map(f=>({id:f.id,name:f.name,desc:'پوشه سازمانی موجود',icon:'▣'}))];
+ box.innerHTML=opts.map(f=>`<label class="folder-option ${String(selectedMoveFolderId??'')===String(f.id)?'selected':''}"><input type="radio" name="moveFolderChoice" value="${esc(f.id)}" ${String(selectedMoveFolderId??'')===String(f.id)?'checked':''}><span class="folder-symbol">${f.icon}</span><span><b>${esc(f.name)}</b><small>${esc(f.desc)}</small></span></label>`).join('');
+ box.querySelectorAll('input[name="moveFolderChoice"]').forEach(r=>r.onchange=()=>{selectedMoveFolderId=r.value;renderMoveFolderOptions();$('#confirmMoveFolderBtn').disabled=false});
+ $('#moveFolderSelectedCount').textContent=fa(selectedBankIds.size)+' شماره انتخاب شده';$('#confirmMoveFolderBtn').disabled=!opts.length;
+}
+async function bulkMoveBusinesses(){
+ if(!bankAdmin()){toast('انتقال گروهی فقط برای مدیر سازمان مجاز است.');return}if(!selectedBankIds.size){toast('ابتدا شماره‌ها را انتخاب کنید.');return}
+ selectedMoveFolderId=bankFolders.length?bankFolders[0].id:'';renderMoveFolderOptions();$('#moveFolderDialog').showModal();
+}
+async function confirmMoveSelectedBusinesses(){
+ const ids=[...selectedBankIds];if(!ids.length){toast('انتخابی برای انتقال باقی نمانده است.');$('#moveFolderDialog').close();return}
+ const btn=$('#confirmMoveFolderBtn');btn.disabled=true;btn.textContent='در حال انتقال...';
+ try{const {data,error}=await sb.rpc('parsniroo_move_businesses',{p_business_ids:ids,p_folder_id:selectedMoveFolderId||null});if(error)throw error;selectedBankIds.clear();$('#selectAllBusinesses').checked=false;$('#moveFolderDialog').close();toast(`${fa(data||0)} رکورد به پوشه انتخاب‌شده منتقل شد.`);await renderBankTables()}
+ catch(error){toast('انتقال انجام نشد: '+(error.message||error))}
+ finally{btn.disabled=false;btn.textContent='تأیید انتقال'}
+}
+async function bulkArchiveBusinesses(){
+ if(!bankAdmin()){toast('بایگانی فقط برای مدیر سازمان مجاز است.');return}const ids=[...selectedBankIds];if(!ids.length){toast('ابتدا شماره‌ها را انتخاب کنید.');return}
+ if($('#businessArchiveFilter').value==='archived'){
+  if(!confirm(`بازیابی ${ids.length} رکورد انتخاب‌شده؟`))return;
+  const {data,error}=await sb.rpc('parsniroo_restore_businesses',{p_business_ids:ids});if(error){toast('بازیابی انجام نشد: '+error.message);return}selectedBankIds.clear();$('#selectAllBusinesses').checked=false;toast(`${fa(data||0)} رکورد بازیابی شد.`);await renderBankTables();return;
+ }
+ const archiveFolder=bankFolders.find(x=>String(x.name||'').trim()==='بایگانی');
+ if(!archiveFolder){toast('پوشه‌ای با نام دقیق «بایگانی» وجود ندارد. ابتدا از «پوشه جدید» این پوشه را بسازید، سپس دوباره بایگانی کنید.');return}
+ if(!confirm(`تعداد ${fa(ids.length)} شماره به پوشه «بایگانی» منتقل و بایگانی شوند؟ سوابق تماس حذف نمی‌شوند.`))return;
+ const moved=await sb.rpc('parsniroo_move_businesses',{p_business_ids:ids,p_folder_id:archiveFolder.id});if(moved.error){toast('انتقال به پوشه بایگانی ناموفق بود: '+moved.error.message);return}
+ const archived=await sb.rpc('parsniroo_archive_businesses',{p_business_ids:ids});if(archived.error){toast('شماره‌ها به پوشه بایگانی منتقل شدند، اما ثبت وضعیت بایگانی ناموفق بود: '+archived.error.message);await renderBankTables();return}
+ selectedBankIds.clear();$('#selectAllBusinesses').checked=false;toast(`${fa(archived.data||0)} شماره به پوشه بایگانی منتقل و بایگانی شدند.`);await renderBankTables();
+}
+async function restoreVisibleBusinesses(){
+ if(!bankAdmin())return;const ids=bankPageRows.map(x=>x.id);if(!ids.length){toast('در این صفحه رکوردی وجود ندارد.');return}const {data,error}=await sb.rpc('parsniroo_restore_businesses',{p_business_ids:ids});if(error){toast(error.message);return}toast(`${fa(data||0)} رکورد بازیابی شد.`);await renderBankTables();
+}
+async function commitImport(){
+ if(!importState)return;if(!cloudMode()){toast('ورود پوشه‌بندی‌شده فقط پس از ورود به حساب سازمانی انجام می‌شود.');return}
+ if(!bankAdmin()){toast('ورود فایل فقط برای مدیر سازمان مجاز است.');return}
+ const records=buildImportRows(),valid=records.filter(r=>r.valid);if(!valid.length){toast('ردیف معتبر برای ثبت وجود ندارد.');return}
+ const phones=[...new Set(valid.flatMap(r=>[r.obj.phone,r.obj.phone2].map(normalizePhone).filter(Boolean)))];
+ const duplicateMap=new Map();for(let j=0;j<phones.length;j+=500){const {data:dups,error:dupErr}=await sb.rpc('parsniroo_find_business_duplicates',{p_phones:phones.slice(j,j+500)});if(dupErr){toast('بررسی تکراری‌های کل مخزن ناموفق بود؛ ورود متوقف شد: '+dupErr.message);return}for(const d of dups||[])for(const p of [d.phone,d.phone2]){const n=normalizePhone(p);if(n)duplicateMap.set(n,d)}}
+ const includeDup=$('#includeImportDuplicates').checked,readyRows=valid.filter(r=>includeDup||![r.obj.phone,r.obj.phone2].some(p=>duplicateMap.has(normalizePhone(p))));if(!readyRows.length){toast('همه ردیف‌های معتبر تکراری هستند؛ چیزی ثبت نشد.');return}
+ const folderId=$('#importFolderSelect').value||null,importId=id(),batchId=id(),created=now();
+ const {error:createErr}=await sb.from('business_imports').insert({id:importId,organization_id:profile.organization_id,folder_id:folderId,file_name:importState.fileName,total_rows:records.length,inserted_rows:0,duplicate_rows:valid.length-readyRows.length,invalid_rows:records.length-valid.length,status:'processing',created_by:user.id});
+ if(createErr){toast('ثبت شناسنامه فایل ناموفق بود: '+createErr.message);return}
+ let inserted=0,failed=null;
+ for(let i=0;i<readyRows.length;i+=200){
+  const chunk=readyRows.slice(i,i+200).map(r=>({id:id(),...r.obj,status:'new',do_not_call:false,folder_id:folderId,import_id:importId,import_batch_id:batchId,imported_at:created,created_by:user.id,created_at:created,updated_at:created,organization_id:profile.organization_id}));
+  const {error}=await sb.from('businesses').insert(chunk);if(error){failed=error;break}inserted+=chunk.length;
+  const {error:progressErr}=await sb.from('business_imports').update({inserted_rows:inserted,updated_at:now()}).eq('id',importId);if(progressErr){failed=progressErr;break}
+ }
+ const finalStatus=failed?(inserted?'partial':'failed'):'completed';await sb.from('business_imports').update({inserted_rows:inserted,status:finalStatus,updated_at:now()}).eq('id',importId);
+ $('#importDialog').close();$('#csvFile').value='';const dupCount=valid.length-readyRows.length;importState=null;selectedBankIds.clear();bankPage=0;await loadBankImports();await renderBankTables();loadDashboard();
+ toast(`${fa(inserted)} رکورد ثبت شد · ${fa(dupCount)} تکراری کنار گذاشته شد${failed?' · خطا: '+failed.message:''}`);
+}
+// Wire repository controls after the original controls have been initialized.
 setupBusinessBank();
+$('#createBusinessFolderBtn').onclick=createBankFolder;$('#moveSelectedBusinessesBtn').onclick=bulkMoveBusinesses;$('#archiveSelectedBusinessesBtn').onclick=bulkArchiveBusinesses;
+$('#businessPrevPage').onclick=()=>{if(bankPage>0){bankPage--;renderBankTables()}};$('#businessNextPage').onclick=()=>{if((bankPage+1)*bankPageLimit()<bankTotal){bankPage++;renderBankTables()}};
+$('#businessPageSize').onchange=()=>{bankPage=0;renderBankTables()};['businessFolderFilter','businessImportFilter','businessArchiveFilter','groupFilter','leadStatusFilter'].forEach(id0=>$('#'+id0).onchange=()=>{bankPage=0;renderBankTables()});
+let bankSearchTimer=null;$('#leadSearch').oninput=()=>{clearTimeout(bankSearchTimer);bankSearchTimer=setTimeout(()=>{bankPage=0;renderBankTables()},300)};
+$('#selectAllBusinesses').onchange=e=>{$$('#businessBankBody [data-bank-select]').forEach(x=>{x.checked=e.target.checked;if(e.target.checked)selectedBankIds.add(x.dataset.bankSelect);else selectedBankIds.delete(x.dataset.bankSelect)});updateBulkActionVisibility()};
+$('#businessBankBody').onchange=e=>{const x=e.target.closest('[data-bank-select]');if(!x)return;if(x.checked)selectedBankIds.add(x.dataset.bankSelect);else selectedBankIds.delete(x.dataset.bankSelect);updateBulkActionVisibility()};
+$('#businessArchiveFilter').onchange=()=>{selectedBankIds.clear();$('#selectAllBusinesses').checked=false;updateBulkActionVisibility();renderBankTables()};
+// Import folder list is refreshed when the import dialog opens.
+const oldImportStart=startImportFile;startImportFile=async function(file){await oldImportStart(file);if(cloudMode())try{await loadBankFolders()}catch(e){toast(e.message)}};
 init();
 
   </script>
